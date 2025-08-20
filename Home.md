@@ -1,1 +1,1 @@
-Welcome to the AstroWebService wiki!
+本wiki提供多种服务！详情请到各页面查看
