@@ -25,9 +25,10 @@ bbs=www.bilibili.com
 user={    
 bili_1753049774=space.bilibili.com/1753049774   
 douyin_37075213021=www.douyin.com/user/MS4wLjABAAAAwpZTSzCbgaPop0LqnwJw5SC1SvYv2rwI5ibpnHdG0ac    
+douyin_wangyuanjing123=www.douyin.com/user/MS4wLjABAAAA__gl9mOyd9eGjonW1Tk5DRsP8XGQbJXUmth_wzHjn9GQTLvqRROlOShZE_8NFsNX    
 }       
 type=挑衅引战，素质低下，发布虚假不实的劣质科普及错误的指导信息(视频类)   
-msg=男，1991年生，ip北京，个人信息锁定(面容+声音+体型)    
+msg=男，1991/1994年生，ip北京，个人信息锁定(面容+声音+体型)    
 
 [bili_1445401333]  
 bbs=www.bilibili.com      
