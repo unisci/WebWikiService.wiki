@@ -11,7 +11,7 @@ bbs_user={
 bili_512318233=space.bilibili.com/512318233
 douyin_szy995=www.douyin.com/user/MS4wLjABAAAAYMiJXxzMfX36hPAhNzTa4j3GtdI2-lbGx42saGVTGb9dnGo_WrJIfa1949sX8_QA     
 baidu_四只眼天文望远镜专家=author.baidu.com/home?context=%7B"uk"%3A"FpwLIJ6XSsqsxZAGB5tL2A"%7D
-}
+}    
 msg=已锁定部分公司员工(声音+面容)
 
 ## 用户黑名单
@@ -37,7 +37,6 @@ msg=男，1991/1994年生，ip北京，个人信息锁定(面容+声音+体型)
 bbs=www.bilibili.com      
 user=space.bilibili.com/1445401333   
 type=挑衅引战，素质低下，发布虚假不实的劣质科普及错误的指导信息(视频类)  
-
 
 [bili_432772851]
 bbs=www.bilibili.com      
