@@ -35,5 +35,9 @@ user=space.bilibili.com/1445401333
 type=挑衅引战，素质低下，发布虚假不实的劣质科普及错误的指导信息(视频类)  
 
 
-432772851
+[bili_432772851]
+bbs=www.bilibili.com      
+user=space.bilibili.com/432772851    
+type=挑衅引战，故意抬杠    
+用户发言存档：   
 2021/2/12 12:00:32="请出专辑介绍手机如何拍摄天文星相"
