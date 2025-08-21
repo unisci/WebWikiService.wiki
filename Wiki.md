@@ -133,7 +133,7 @@ status=ok
 url_cn="www.ricoh-imaging.com.cn/china/products/binoculars/eye/"  
 type=eyepieces  
 
-## software软件
+## Software软件
 
 ### [TheSkyX]  
 company="Software Bisque"  
