@@ -1,11 +1,38 @@
 # 官网链接服务
 本服务提供官网链接及其网站监控服务    
 
-## 双筒望远镜
+## Binoculars双筒望远镜
 
+### [Swarovski Optik]施华洛世奇  
+company="Swarovski Optik"  
+url="www.swarovskioptik.com/int/zh/outdoor/products/binoculars"  
+status=ok  
 
+### [Leica]徕卡
+company="Leica Camera AG"  
+url="leica-camera.com/en-int/sport-optics/experience-nature/binculars"  
+status=ok  
+url_cn="www.leica-camera.cn/about-leica-binculars"  
 
-## 望远镜    
+### [Zeiss]蔡司
+company="Zeiss Group"  
+url="www.zeiss.com/consumer-products/int/nature-observation.html#binoculars"  
+status=ok  
+url_cn="www.zeiss.com.cn/consumer-products/nature-observation.html#binoculars"  
+
+### [Canon]佳能
+company="Canon Inc."  
+url="personal.canon.jp/product/binoculars/lineup"  
+status=ok  
+url_cn="www.canon.com.cn/overview/telscope.html"  
+
+### [Nicon]尼康
+company="Nikon Corporation"  
+url="imaging.nikon.com/sport-optics/lineup/"  
+status=ok  
+url_cn="www.nikon.com.cn/sc_CN/products/categories/sport_optics/binoculars.page"  
+
+## Telescope望远镜    
 
 ### [Celestron]星特朗    
 company="Celestron"    
