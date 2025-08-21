@@ -3,9 +3,9 @@
 ## 产品黑名单
 
 [四只眼望远镜]
-url=
-type=望远镜    
-comment=垃圾产品中的垃圾，极其差劲的垃圾    
+url=    
+type=望远镜     
+comment=垃圾产品中的垃圾，极其差劲的垃圾       
 bbs_user={    
 bili_512318233=space.bilibili.com/512318233
 douyin_szy995=www.douyin.com/user/MS4wLjABAAAAYMiJXxzMfX36hPAhNzTa4j3GtdI2-lbGx42saGVTGb9dnGo_WrJIfa1949sX8_QA     
@@ -30,10 +30,10 @@ type=挑衅引战，素质低下，发布虚假不实的劣质科普及错误的
 msg=男，1991年生，ip北京，个人信息锁定(面容+声音+体型)    
 
 [bili_1445401333]  
-bbs=www.bilibili.com    
+bbs=www.bilibili.com      
 user=space.bilibili.com/1445401333   
 type=挑衅引战，素质低下，发布虚假不实的劣质科普及错误的指导信息(视频类)  
 
 
-
-请出专辑介绍手机如何拍摄天文星相
+432772851
+2021/2/12 12:00:32="请出专辑介绍手机如何拍摄天文星相"
