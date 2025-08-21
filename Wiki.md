@@ -24,3 +24,14 @@ company="株式会社 高橋製作所"
 url="takahashijapan.jp"    
 status=ok    
 url_cn="www.takahashicn.com"    
+
+### [Orion]猎户
+company="Orion Optics"    
+url="www.telescope.com"    
+status=ok    
+
+### [Vixen]威信
+company="株式会社 ビクセン"    
+url="www.vixen.co.jp"    
+status=ok    
+status_cn="global.vixen.co.jp/cn/"    
