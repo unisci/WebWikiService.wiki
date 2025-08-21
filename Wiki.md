@@ -11,7 +11,7 @@ url_cn="www.celestron.com.cn"
 [Meade]米德
 company="Meade Instruments"    
 url="www.meade.com"    
-status=closed    
+status=这是一个红色文本 <span class="red-text">红色</span>。    
 
 [Sky-Watcher]信达(星达)
 company="Pacific Telescope Corp."    
