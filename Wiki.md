@@ -35,3 +35,14 @@ company="株式会社 ビクセン"
 url="www.vixen.co.jp"    
 status=ok    
 status_cn="global.vixen.co.jp/cn/"    
+
+### [Sharpstar]锐星
+company="嘉兴锐星光学仪器有限公司"    
+url="gb.sharpstar-optics.com"    
+status=ok    
+status_en="www.sharpstar-optics.com"    
+
+### [WILLIAM OPTICS]威廉光学(景德光学)
+company="WILLIAM OPTICS"    
+url="williamoptics.com"    
+status=ok    
