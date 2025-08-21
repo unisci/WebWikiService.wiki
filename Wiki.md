@@ -78,3 +78,98 @@ status_en="www.sharpstar-optics.com"
 company="WILLIAM OPTICS"    
 url="williamoptics.com"    
 status=ok    
+
+## Accessoris附件
+
+### [ZWO]振旺
+company="苏州振旺光电有限公司"  
+url="www.zwoastro.cn"  
+status=ok  
+url_en="zwoasi.com"  
+type=ccd  
+
+### [QHYCCD]
+company="光速视觉(北京)科技有限公司"  
+url="www.qhyccd.cn"  
+status=ok  
+url_en="www.qhyccd.com"  
+type=ccd  
+
+### [QSI]量子科学照相
+company="Atik Cameras Limited"  
+url="qsimaging.com"  
+status=ok  
+type=ccd  
+
+### [SBIG]圣巴巴拉仪器集团
+company="Diffraction Limited"  
+url="diffractionlimited.com"  
+status=ok  
+type=ccd  
+
+### [Finger Lakes]手指湖仪器
+company="Finger Lakes Instrumentation"  
+url="flicamera.com"  
+status=ok  
+type=ccd  
+
+### [PlayerOne]头号玩家
+company="头号玩家天文科技"  
+url="player-one-astronomy.cn"  
+status=ok  
+url_en="player-one-astronomy.com"  
+type=ccd  
+
+### [Tele Vue]
+company="Tele Vue Optics"  
+url="www.televue.com"  
+status=ok  
+type=eyepieces  
+
+### [Pentax]宾得
+company="リコーイメージング株式会社"  
+url="www.ricoh-imaging.co.jp/japan/products/binoculars/eye/"  
+status=ok  
+url_cn="www.ricoh-imaging.com.cn/china/products/binoculars/eye/"  
+type=eyepieces  
+
+## software软件
+
+### [TheSkyX]  
+company="Software Bisque"  
+url="www.bisque.com"  
+status=ok  
+
+### [StarryNight]  
+url="www.starrynight.com"  
+status=ok  
+
+### [Sky Voyager]  
+company="Carina Software & Instruments, Inc"  
+url="carinasoft.com"  
+status=ok  
+
+### [Stellarium]  
+url="stellarium.org/zh_CN/"  
+status=ok  
+
+### [The Earth Centered Universe]
+url="nova-astro.com"
+status=ok
+
+### [Redshift]  
+url="redshiftsky.com/redshift-9/"  
+status=ok  
+
+### [Cartes du Ciel]  
+url="ap-i.net/skychart"  
+status=ok  
+
+### [Virtual Moon Atlas]  
+url="www.ap-i.net/avl/fr/start"  
+status=ok  
+
+### [SkyTools]
+company="Skyhound"
+url="skyhound.com/order.html"
+status=ok
