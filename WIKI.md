@@ -1,1 +1,1 @@
-Welcome to the AstroWebService wiki!
+# 望远镜
