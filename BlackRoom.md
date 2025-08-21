@@ -14,6 +14,13 @@ type=挑衅引战，发布虚假不实信息
 [bili_1753049774]
 bbs=www.bilibili.com
 user=space.bilibili.com/1753049774
-type=挑衅引战，素质低下，发布虚假不实的科普及错误的指导信息(视频类)  
-  
-[]
+type=挑衅引战，素质低下，发布虚假不实的劣质科普及错误的指导信息(视频类)  
+
+[bili_1445401333]
+bbs=www.bilibili.com  
+user=space.bilibili.com/1445401333  
+type=挑衅引战，素质低下，发布虚假不实的劣质科普及错误的指导信息(视频类) 
+
+
+
+请出专辑介绍手机如何拍摄天文星相
