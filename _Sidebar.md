@@ -1,1 +1,0 @@
-@星月社 All rights received.
