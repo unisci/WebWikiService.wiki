@@ -19,7 +19,7 @@ url="www.skywatcher.com"
 status=ok    
 url_cn="www.xdwyj.com"    
 
-### [Takahashi](高桥)
+### [Takahashi]高桥
 company="株式会社 高橋製作所"    
 url="takahashijapan.jp"    
 status=ok    
