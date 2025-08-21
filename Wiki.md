@@ -171,5 +171,98 @@ status=ok
 
 ### [SkyTools]
 company="Skyhound"
-url="skyhound.com/order.html"
+url="skyhound.com/order.html"  
+status=ok
+
+### [Deepsky]
+company="Deepsky Corp."  
+url="mikegotka.com/DAS/index.htm"   
+status=ok  
+
+### [AstroPlanner]
+url="www.astroplanner.net"  
+status=ok  
+
+### [Deepsky Planner]
+url="knightware.biz/dsp/"  
+status=ok  
+
+### [EQMOD]
+url="eq-mod.sourceforge.net/downloadindex.html"  
+status=ok  
+
+### [ASCOM]
+url="www.ascom-standards.org"  
+status=ok  
+
+### [PHD2]
+url="openphdguiding.org"  
+status=ok  
+
+### [Observatory]
+url="codeobsession.com/observatory"  
+status=ok  
+
+### [ALLSKEYE]
+url="www.allskeye.com"  
+status=ok  
+
+### [UFOCapture]
+url="sonotaco.com/soft/e_index.html"  
+status=ok  
+
+### [HandyAVI]
+url="www.azcendant.com"  
+status=ok  
+
+### [FireCapture]
+url="www.firecapture.de"
+status=ok
+
+### [SharpCap]
+url="www.sharpcap.co.uk"  
+status=ok  
+
+### [APT]
+url="astrophotography.app"  
+status=ok  
+
+### [Voyager]
+url="software.starkeeper.it"  
+status=ok  
+
+### [MaximDL]
+url="www.cyanogen.com/product/maxim-dl/"  
+status=ok  
+
+### [Nighttime Imaging 'N' Astronomy(N.I.N.A)]
+url="nighttime-imaging.eu"  
+status=ok  
+
+### [SGP]
+url="www.sequencegeneratorpro.com/sgpro/"  
+status=ok
+
+### [Registax]
+url="www.astronomie.be/registax/download.html"  
+status=ok
+
+### [WinJUPOS]
+url="jupos.org/gh/download.htm"  
+status=ok
+
+### [DeepSkyStacker]
+url="deepskystacker.free.fr/english/index.html"  
+status=ok
+
+### [Siril]
+url="siril.org"  
+status=ok
+
+### [PixInsight]
+url="pixinsight.com"  
+status=ok
+
+### [StarTools]
+url="www.startools.org"  
 status=ok
