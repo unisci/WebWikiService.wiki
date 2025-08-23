@@ -10,7 +10,7 @@
 ## [黑名单](https://github.com/unisci/WebWikiService/wiki/BlackRoom)
 ## [技术指导](https://github.com/unisci/WebWikiService/wiki/Guide)
 ## [产品测评](https://github.com/unisci/WebWikiService/wiki/Evaluation)
-## [观测预报](https://github.com/unisci/WebWikiService/wiki/Forecast)
+## [观测预报](/Forecast)
 # 技术支持
 我们为您提供技术支持服务，您可以通过此链接访问该服务。     
 [技术支持](https://github.com/unisci/WebWikiService/issues)     
