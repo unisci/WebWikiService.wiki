@@ -13,4 +13,5 @@
 ## [观测预报](https://github.com/unisci/WebWikiService/wiki/Forecast)
 # 技术支持
 我们为您提供技术支持服务，您可以通过此链接访问该服务。     
-[技术支持](https://github.com/unisci/WebWikiService/issues)
+[技术支持](https://github.com/unisci/WebWikiService/issues)     
+请勿在技术支持页面中发表任何违反法律法规道德秩序公序良俗相关的内容，否则我们会向您追究一切法律责任。
