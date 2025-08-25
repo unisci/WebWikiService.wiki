@@ -1,4 +1,4 @@
-# 星月社综合服务
+# 星月樱色星空梦——星月社综合服务
 ## 警告(Warning)
 Do not copy or download this wiki.All functions are only avaliable on this webpage.<br/>
 We only provide 简体中文(Simplified Chinese) services. If you need other languages, such as English, please use the translation function of your browser.<br/>
