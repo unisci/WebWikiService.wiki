@@ -1,1 +1,1 @@
-@星月社 All rights received.
+© 星月社. All rights received.
