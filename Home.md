@@ -1,9 +1,9 @@
-# 警告
+# 警告(Warning)
 Do not copy or download this wiki.All functions are only avaliable on this webpage.<br/>
 We only provide 简体中文(Simplified Chinese) services. If you need other languages, such as English, please use the translation function of your browser.<br/>
 Any act of copying, downloading, or archiving this product violates our management regulations.<br/>
 We will hold violators accountable for all legal responsibilities and reserve all rights and final interpretation.<br/>
-All rights reserved, infringement will be prosecuted.No part of this product may be reproduced or transmitted in any form or by may.<br/>
+All rights reserved, infringement will be prosecuted. No part of this product may be reproduced or transmitted in any form or by may.<br/>
 请勿复制或下载本wiki。本产品提供的所有功能仅限此网页线上使用。<br/>
 任何复制、存档、下载本产品的行为均违反我社管理规定。<br/>
 我们会追究违规者的一切法律责任，并保留所有权利和最终解释权。<br/>
