@@ -1,6 +1,6 @@
 # 警告
 Do not copy or download this wiki.All functions are only avaliable on this webpage.<br/>
-We only provide 简体中文 services. If you need other languages, such as English, please use the translation function of your browser.<br/>
+We only provide 简体中文(Simplified Chinese) services. If you need other languages, such as English, please use the translation function of your browser.<br/>
 Any act of copying, downloading, or archiving this product violates our management regulations.<br/>
 We will hold violators accountable for all legal responsibilities and reserve all rights and final interpretation.<br/>
 © Star-and-Moon-Group. All rights reserved.<br/>
