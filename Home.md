@@ -1,3 +1,9 @@
+# 警告
+Do not copy or download this wiki.All functions are only avaliable on this webpage.<br/>
+We only provide 简体中文 services. If you need other languages, such as English, please use the translation function of your browser.<br/>
+@2019-2025 星月社. All rights received.<br/>
+请勿复制或下载本wiki。本产品提供的所有功能仅限此网页线上使用。<br/>
+
 # 产品说明
 本产品提供多种服务，详情请到各页面查看。
 # 使用协议
