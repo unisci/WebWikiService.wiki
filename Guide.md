@@ -75,7 +75,7 @@
 天王星(Uranus)
 #### 海王星
 海王星(Neptune)
-#### 矮行星(dwarf of planet)与小行星(asteroid)
+#### 矮行星与小行星
 ##### 冥王星
 冥王星(Pluto)
 冥卫一(Charon)
