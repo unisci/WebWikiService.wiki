@@ -5,7 +5,7 @@
 
 ### [Swarovski Optik]施华洛世奇
 company="Swarovski Optik"<br/>
-url="[网站](www.swarovskioptik.com/int/zh/outdoor/products/binoculars)"<br/>
+url=[施华洛世奇·官方网站(Swarovski Optik)](www.swarovskioptik.com/int/zh/outdoor/products/binoculars)<br/>
 status=ok<br/>
 
 ### [Leica]徕卡
