@@ -3,9 +3,9 @@
 
 ## Binoculars双筒望远镜
 
-### [Swarovski Optik]施华洛世奇  
+### [[Swarovski Optik]施华洛世奇](www.swarovskioptik.com/int/zh/outdoor/products/binoculars)  
 company="Swarovski Optik"  
-url="www.swarovskioptik.com/int/zh/outdoor/products/binoculars"  
+url=""  
 status=ok  
 
 ### [Leica]徕卡
