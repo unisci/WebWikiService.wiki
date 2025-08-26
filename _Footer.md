@@ -1,2 +1,2 @@
 © 星月社. All rights reserved.<br/>
-(#top)
+[返回顶部](#top)
