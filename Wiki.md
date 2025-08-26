@@ -6,7 +6,7 @@
 ### [Swarovski Optik]施华洛世奇  
 company="Swarovski Optik"  
 url="www.swarovskioptik.com/int/zh/outdoor/products/binoculars"  
-status=<font color="Red">ok</font>  
+status=ok  
 
 ### [Leica]徕卡
 company="Leica Camera AG"  
