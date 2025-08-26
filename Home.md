@@ -6,7 +6,7 @@ Any act of copying, downloading, or archiving this product violates our manageme
 We will hold violators accountable for all legal responsibilities and reserve all rights and final interpretation.<br/>
 All rights reserved, infringement will be prosecuted. No part of this product may be reproduced or transmitted in any form or by may.<br/>
 请勿复制或下载本wiki。本产品提供的所有功能仅限此网页线上使用。<br/>
-任何复制、存档、下载本产品的行为均违反我们社团的管理规定。<br/>
+任何复制、存档、下载本产品的行为均违反我们的管理规定。<br/>
 我们会追究违规者的一切法律责任，并保留所有权利和最终解释权。<br/>
 版权所有，侵权必究。<br/>
 星月社<br/>
@@ -15,7 +15,7 @@ All rights reserved, infringement will be prosecuted. No part of this product ma
 ## 使用协议
 欢迎使用本产品。为了向您提供更好的服务，请您认真阅读本协议。<br/>
 1、本产品不允许您复制或下载任何内容，亦不提供任何形式的本地服务。<br/>
-2、由于社团业务繁忙，部分内容可能更新延迟，本社团不承担任何责任。<br/>
+2、由于业务繁忙，部分内容可能更新延迟，不承担任何责任。<br/>
 ## 服务列表
 ### [知识库](./Wiki)
 ### [公告](./Notice)
