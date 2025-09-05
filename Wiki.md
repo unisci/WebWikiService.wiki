@@ -28,28 +28,28 @@ status=ok<br/>
 
 ### [Nicon]尼康
 company="Nikon Corporation"  
-url="imaging.nikon.com/sport-optics/lineup/"  
-status=ok  
-url_cn="www.nikon.com.cn/sc_CN/products/categories/sport_optics/binoculars.page"  
+[[Nicon]尼康](imaging.nikon.com/sport-optics/lineup/)<br/>
+status=ok<br/>
+[[Nicon]尼康(中国)](www.nikon.com.cn/sc_CN/products/categories/sport_optics/binoculars.page)<br/>
 
 ## Telescope望远镜    
 
-### [Celestron]星特朗    
-company="Celestron"    
-url="www.celestron.com"    
-status=ok   
-url_cn="www.celestron.com.cn"    
+### [Celestron]星特朗
+company="Celestron"<br/>
+[[Celestron]星特朗](www.celestron.com)<br/>
+status=ok<br/>
+[[Celestron]星特朗(中国)](www.celestron.com.cn)<br/>
 
 ### [Meade]米德
-company="Meade Instruments"    
-url="www.meade.com"    
-status=ok    
+company="Meade Instruments"<br/>
+[[Meade]米德](www.meade.com)<br/>
+status=ok<br/>
 
 ### [Sky-Watcher]信达(星达)
 company="Pacific Telescope Corp."    
-url="www.skywatcher.com"    
+[[Sky-Watcher]信达(星达)](www.skywatcher.com)<br/>
 status=ok    
-url_cn="www.xdwyj.com"    
+[[Sky-Watcher]信达(星达)(中国)](www.xdwyj.com)<br/>
 
 ### [Takahashi]高桥
 company="株式会社 高橋製作所"    
