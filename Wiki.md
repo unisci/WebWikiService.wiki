@@ -68,15 +68,20 @@ company="株式会社 ビクセン"<br/>
 status=ok<br/>
 [[Vixen]威信(中国)](global.vixen.co.jp/cn/)<br/>
 
+### [WILLIAM OPTICS]景德光学
+company="WILLIAM OPTICS"<br/>
+[[WILLIAM OPTICS]景德光学](williamoptics.com)<br/>
+status=ok<br/>
+
 ### [Sharpstar]锐星
 company="嘉兴锐星光学仪器有限公司"<br/>
 [[Sharpstar]锐星](gb.sharpstar-optics.com)<br/>
 status=ok<br/>
 [[Sharpstar]锐星(国际)](www.sharpstar-optics.com)<br/>
 
-### [WILLIAM OPTICS]景德光学
-company="WILLIAM OPTICS"<br/>
-[[WILLIAM OPTICS]景德光学](williamoptics.com)<br/>
+### [Sky Rover]天虎
+company="云南天虎光学科技有限公司"<br/>
+[[Sky Rover]天虎](www.sky-rover.cn)<br/>
 status=ok<br/>
 
 ## Accessoris附件
