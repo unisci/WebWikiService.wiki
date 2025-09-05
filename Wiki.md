@@ -46,38 +46,38 @@ company="Meade Instruments"<br/>
 status=ok<br/>
 
 ### [Sky-Watcher]信达(星达)
-company="Pacific Telescope Corp."    
+company="Pacific Telescope Corp."<br/>
 [[Sky-Watcher]信达(星达)](www.skywatcher.com)<br/>
-status=ok    
+status=ok<br/>
 [[Sky-Watcher]信达(星达)(中国)](www.xdwyj.com)<br/>
 
 ### [Takahashi]高桥
-company="株式会社 高橋製作所"    
-url="takahashijapan.jp"    
-status=ok    
-url_cn="www.takahashicn.com"    
+company="株式会社 高橋製作所"<br/>
+[[Takahashi]高桥](takahashijapan.jp)<br/>
+status=ok<br/>
+[[Takahashi]高桥(中国)](www.takahashicn.com)<br/>
 
 ### [Orion]猎户
-company="Orion Optics"    
-url="www.telescope.com"    
-status=ok    
+company="Orion Optics"<br/>
+[[Orion]猎户](www.telescope.com)<br/>
+status=ok<br/>
 
 ### [Vixen]威信
-company="株式会社 ビクセン"    
-url="www.vixen.co.jp"    
-status=ok    
-status_cn="global.vixen.co.jp/cn/"    
+company="株式会社 ビクセン"<br/>
+[[Vixen]威信](www.vixen.co.jp)<br/>
+status=ok<br/>
+[[Vixen]威信(中国)](global.vixen.co.jp/cn/)<br/>
 
 ### [Sharpstar]锐星
-company="嘉兴锐星光学仪器有限公司"    
-url="gb.sharpstar-optics.com"    
-status=ok    
-status_en="www.sharpstar-optics.com"    
+company="嘉兴锐星光学仪器有限公司"<br/>
+[[Sharpstar]锐星](gb.sharpstar-optics.com)<br/>
+status=ok<br/>
+[[Sharpstar]锐星(国际)](www.sharpstar-optics.com)<br/>
 
-### [WILLIAM OPTICS]威廉光学(景德光学)
-company="WILLIAM OPTICS"    
-url="williamoptics.com"    
-status=ok    
+### [WILLIAM OPTICS]景德光学
+company="WILLIAM OPTICS"<br/>
+[[WILLIAM OPTICS]景德光学](williamoptics.com)<br/>
+status=ok<br/>
 
 ## Accessoris附件
 
