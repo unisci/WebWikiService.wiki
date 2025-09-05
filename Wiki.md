@@ -82,55 +82,55 @@ status=ok<br/>
 ## Accessoris附件
 
 ### [ZWO]振旺
-company="苏州振旺光电有限公司"  
-url="www.zwoastro.cn"  
-status=ok  
-url_en="zwoasi.com"  
-type=ccd  
+company="苏州振旺光电有限公司"<br/>
+[[ZWO]振旺](www.zwoastro.cn)<br/>
+status=ok<br/>
+[[ZWO]振旺(国际)](zwoasi.com)<br/>
+type=ccd<br/>
 
 ### [QHYCCD]
 company="光速视觉(北京)科技有限公司"  
-url="www.qhyccd.cn"  
-status=ok  
-url_en="www.qhyccd.com"  
-type=ccd  
+[QHYCCD](www.qhyccd.cn)<br/>
+status=ok<br/>
+[QHYCCD(国际)]www.qhyccd.com)<br/>
+type=ccd<br/>
 
 ### [QSI]量子科学照相
-company="Atik Cameras Limited"  
-url="qsimaging.com"  
-status=ok  
-type=ccd  
+company="Atik Cameras Limited"<br/>
+[[QSI]量子科学照相](qsimaging.com)<br/>
+status=ok<br/>
+type=ccd<br/>
 
 ### [SBIG]圣巴巴拉仪器集团
 company="Diffraction Limited"  
-url="diffractionlimited.com"  
-status=ok  
-type=ccd  
+[[SBIG]圣巴巴拉仪器集团](diffractionlimited.com)<br/>
+status=ok<br/>
+type=ccd<br/>
 
 ### [Finger Lakes]手指湖仪器
-company="Finger Lakes Instrumentation"  
-url="flicamera.com"  
-status=ok  
-type=ccd  
+company="Finger Lakes Instrumentation"<br/>
+[[Finger Lakes]手指湖仪器](flicamera.com)<br/>
+status=ok<br/>
+type=ccd<br/>
 
 ### [PlayerOne]头号玩家
-company="头号玩家天文科技"  
-url="player-one-astronomy.cn"  
-status=ok  
-url_en="player-one-astronomy.com"  
-type=ccd  
+company="头号玩家天文科技"<br/>
+[[PlayerOne]头号玩家](player-one-astronomy.cn)<br/>
+status=ok<br/>
+[[PlayerOne]头号玩家(国际)](player-one-astronomy.com)<br/>
+type=ccd<br/>
 
 ### [Tele Vue]
-company="Tele Vue Optics"  
-url="www.televue.com"  
-status=ok  
-type=eyepieces  
+company="Tele Vue Optics"<br/>
+[Tele Vue](www.televue.com)<br/>
+status=ok<br/>
+type=eyepieces<br/>
 
 ### [Pentax]宾得
-company="リコーイメージング株式会社"  
-url="www.ricoh-imaging.co.jp/japan/products/binoculars/eye/"  
-status=ok  
-url_cn="www.ricoh-imaging.com.cn/china/products/binoculars/eye/"  
+company="リコーイメージング株式会社"<br/>
+[[Pentax]宾得](www.ricoh-imaging.co.jp/japan/products/binoculars/eye/)<br/>
+status=ok<br/>
+[[Pentax]宾得(中国)](www.ricoh-imaging.com.cn/china/products/binoculars/eye/)<br/>
 type=eyepieces  
 
 ## Software软件
