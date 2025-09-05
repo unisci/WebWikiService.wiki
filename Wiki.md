@@ -16,8 +16,8 @@ status=ok<br/>
 
 ### [Zeiss]蔡司
 company="Zeiss Group"  
-url="www.zeiss.com/consumer-products/int/nature-observation.html#binoculars"  
-status=ok  
+[[Zeiss]蔡司](www.zeiss.com/consumer-products/int/nature-observation.html#binoculars)
+status=ok
 url_cn="www.zeiss.com.cn/consumer-products/nature-observation.html#binoculars"  
 
 ### [Canon]佳能
