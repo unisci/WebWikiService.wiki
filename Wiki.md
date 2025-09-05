@@ -3,15 +3,16 @@
 
 ## Binoculars双筒望远镜
 
-### [[Swarovski Optik]施华洛世奇](www.swarovskioptik.com/int/zh/outdoor/products/binoculars)
+### [Swarovski Optik]施华洛世奇
 company="Swarovski Optik"<br/>
+[[Swarovski Optik]施华洛世奇](www.swarovskioptik.com/int/zh/outdoor/products/binoculars)<br/>
 status=ok<br/>
 
 ### [Leica]徕卡
 company="Leica Camera AG"<br/>
-url="leica-camera.com/en-int/sport-optics/experience-nature/binculars"<br/>
-status=ok  
-url_cn="www.leica-camera.cn/about-leica-binculars"  
+[[Leica]徕卡](leica-camera.com/en-int/sport-optics/experience-nature/binculars)<br/>
+status=ok<br/>
+[[Leica]徕卡(中国)](www.leica-camera.cn/about-leica-binculars)
 
 ### [Zeiss]蔡司
 company="Zeiss Group"  
