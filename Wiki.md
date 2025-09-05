@@ -12,19 +12,19 @@ status=ok<br/>
 company="Leica Camera AG"<br/>
 [[Leica]徕卡](leica-camera.com/en-int/sport-optics/experience-nature/binculars)<br/>
 status=ok<br/>
-[[Leica]徕卡(中国)](www.leica-camera.cn/about-leica-binculars)
+[[Leica]徕卡(中国)](www.leica-camera.cn/about-leica-binculars)<br/>
 
 ### [Zeiss]蔡司
-company="Zeiss Group"  
-[[Zeiss]蔡司](www.zeiss.com/consumer-products/int/nature-observation.html#binoculars)
-status=ok
-url_cn="www.zeiss.com.cn/consumer-products/nature-observation.html#binoculars"  
+company="Zeiss Group"<br/>
+[[Zeiss]蔡司](www.zeiss.com/consumer-products/int/nature-observation.html#binoculars)<br/>
+status=ok<br/>
+[[Zeiss]蔡司(中国)](www.zeiss.com.cn/consumer-products/nature-observation.html#binoculars)<br/>
 
 ### [Canon]佳能
 company="Canon Inc."  
-url="personal.canon.jp/product/binoculars/lineup"  
-status=ok  
-url_cn="www.canon.com.cn/overview/telscope.html"  
+[[Canon]佳能](personal.canon.jp/product/binoculars/lineup)<br/>
+status=ok<br/>
+[[Canon]佳能(中国)](www.canon.com.cn/overview/telscope.html)<br/>
 
 ### [Nicon]尼康
 company="Nikon Corporation"  
