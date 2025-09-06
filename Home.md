@@ -20,6 +20,7 @@ All rights reserved, infringement will be prosecuted. No part of this product ma
 一旦您使用我们的服务，就视为您已经接受我们的协议；否则，请不要使用我们提供的任何服务。<br/>
 1、本产品不允许您复制或下载任何内容，亦不提供任何形式的本地服务。<br/>
 2、由于业务繁忙，部分内容可能更新延迟，不承担任何责任。<br/>
+3、本产品的修订历史不属于服务的一部分，您不得以其作为任何依据。<br/>
 ## 服务列表
 ### [黑名单](./BlackRoom)
 ### [产品测评](./Evaluation)
