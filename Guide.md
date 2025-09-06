@@ -133,7 +133,7 @@ The Earth Centered Universe是一个不错的星图软件，现在免费提供�
 Cartes du Ciel是一个开源软件，适合拥有丰富经验的用户使用。  
 ###### 观测软件
 月球观测软件有许多，我们推荐Virtual Moon Atlas，能够提供强大的功能。
-深空观测软件我们推荐Deepsky Planner(Deepsky Planner9价格为$85)和AstroPlanner($45,存储介质需付费)，它们的筛选功能强大。
+深空观测软件我们推荐Deepsky Planner(Deepsky Planner9价格为$85)和AstroPlanner($45,存储介质需付费)，它们的筛选功能强大。SkyTools也不错，最新版本为SkyTools 4.1，Visual Professional价格为$179.95，Imaging价格为$199.95，Visual Standard Edition价格为$99.95，Standard+Real Time Observing价格为$139.95。
 ## 目视观测
 ### 观测太阳
 警告：绝对不允许通过肉眼、照相机取景器、望远镜等任何方式直接观察太阳，否则可能会导致不可逆的视觉损伤。  
