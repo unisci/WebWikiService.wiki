@@ -136,7 +136,7 @@
 ##### 第D档：￥1500-￥3000
 在这个档位，你将迎来国内摄影与目视观测的“神器”——被称为“信达小黑”的信达(Sky-Watcher)的BKP150750EQ3，我们认为，这是你在此挡位能买到的好物。
 ##### 第C档：￥3000-￥5000
-在此档位，星特朗(Celestron)的NexStar 127SLT Computerized Telescope是相当优秀的选择。127
+在此档位，星特朗(Celestron)的NexStar 127SLT Computerized Telescope是相当优秀的选择。
 ##### 第B档：￥5000-￥8000
 在此档位，米德(Meade)的ETX125 AT 127mm Goto MCT是相当优秀的选择。  
 星特朗C5 Optial Tube Assembly和C6 Optial Tube Assembly是不错的选择。你需要至少使用信达HEQ5赤道仪才能架设。
