@@ -138,7 +138,8 @@
 ##### 第C档：￥3000-￥5000
 在此档位，星特朗(Celestron)的NexStar 127SLT Computerized Telescope是相当优秀的选择。
 ##### 第B档：￥5000-￥8000
-在此档位，米德(Meade)的ETX125 AT 127mm Goto MCT是相当优秀的选择。
+在此档位，米德(Meade)的ETX125 AT 127mm Goto MCT是相当优秀的选择。  
+星特朗C5 Optial Tube Assembly和C6 Optial Tube Assembly是不错的选择。你需要至少使用信达HEQ5赤道仪才能架设。
 ##### 第A档：￥8000-￥10000
 如果追求极致的摄影，锐星(Askar)的80PHQ表现极佳。  
 目视观测方面，星特朗的C8 Optial Tube Assembly是极佳的选择。但是你需要注意，C8很重，你必须至少使用信达HEQ5或星特朗AVX赤道仪才能架设。如果你没有这样的赤道仪，请勿选择，或考虑更低的型号。
