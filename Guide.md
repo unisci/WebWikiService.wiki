@@ -179,7 +179,7 @@
 ##### 电子星图
 ###### 天文馆软件
 天文馆软件可以逼真地模拟你所看到的天空。  
-Starry Night(www.starrynight.com)是一个很好的天文馆软件，可以部署在Windows和MacOS上，它能够很好地模拟真实的天空。最新版本Starry Night 8，提供多个不同的版本，其中Pro Plus价格为$259.95，Pro的价格为$159.95，Enthusiast的价格为$89.95，CSAP的价格仅为$59.95。  
+Starry Night(starrynight:www.starrynight.com)是一个很好的天文馆软件，可以部署在Windows和MacOS上，它能够很好地模拟真实的天空。最新版本Starry Night 8，提供多个不同的版本，其中Pro Plus价格为$259.95，Pro的价格为$159.95，Enthusiast的价格为$89.95，CSAP的价格仅为$59.95。  
 TheSky(Software Bisque,www.bisque.com)也是一个很好的天文馆软件，但更为强大，且不适合初学者。提供多个不同的版本，Serious的价格为$195，Professional的价格为$395，Imaging Bundle价格为$695，而Universal Bundle的价格高达$1095。  
 Stellarium是一个开源软件，也提供优秀的能力。它是免费的开源软件，基于GPL-2.0协议开源提供。
 Voyager也是较好的天文馆软件，虽然仅提供一种版本，但支持多个订购方式，当前最新版本为Voyager 4.5，其中DVD价格$180，CD价格$125，CD Download价格$99，从上一大版本升级需要付费。  
