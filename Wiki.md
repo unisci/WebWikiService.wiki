@@ -147,23 +147,10 @@ status=ok
 
 ### [StarryNight]  
 url="www.starrynight.com"  
-status=ok  
-
-### [Sky Voyager]  
-company="Carina Software & Instruments, Inc"  
-url="carinasoft.com"  
-status=ok  
+status=ok   
 
 ### [Stellarium]  
 url="stellarium.org/zh_CN/"  
-status=ok  
-
-### [The Earth Centered Universe]
-url="nova-astro.com"
-status=ok
-
-### [Redshift]  
-url="redshiftsky.com/redshift-9/"  
 status=ok  
 
 ### [Cartes du Ciel]  
@@ -172,24 +159,6 @@ status=ok
 
 ### [Virtual Moon Atlas]  
 url="www.ap-i.net/avl/fr/start"  
-status=ok  
-
-### [SkyTools]
-company="Skyhound"
-url="skyhound.com/order.html"  
-status=ok
-
-### [Deepsky]
-company="Deepsky Corp."  
-url="mikegotka.com/DAS/index.htm"   
-status=ok  
-
-### [AstroPlanner]
-url="www.astroplanner.net"  
-status=ok  
-
-### [Deepsky Planner]
-url="knightware.biz/dsp/"  
 status=ok  
 
 ### [EQMOD]
