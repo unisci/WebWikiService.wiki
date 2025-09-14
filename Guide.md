@@ -182,15 +182,15 @@
 Starry Night(starrynight:www.starrynight.com)是一个很好的天文馆软件，可以部署在Windows和MacOS上，它能够很好地模拟真实的天空。最新版本Starry Night 8，提供多个不同的版本，其中Pro Plus价格为$259.95，Pro的价格为$159.95，Enthusiast的价格为$89.95，CSAP的价格仅为$59.95。  
 TheSky(Software Bisque,www.bisque.com)也是一个很好的天文馆软件，但更为强大，且不适合初学者。提供多个不同的版本，Serious的价格为$195，Professional的价格为$395，Imaging Bundle价格为$695，而Universal Bundle的价格高达$1095。  
 Stellarium是一个开源软件，也提供优秀的能力。它是免费的开源软件，基于GPL-2.0协议开源提供。
-Voyager也是较好的天文馆软件，虽然仅提供一种版本，但支持多个订购方式，当前最新版本为Voyager 4.5，其中DVD价格$180，CD价格$125，CD Download价格$99，从上一大版本升级需要付费。  
-Redshift表现也不错，价格更低一些，当前最新版本为Redshift 9，标准版价格仅€29，Premium价格€99。
+Voyager(Carina Software & Instruments, Inc:carinasoft.com)也是较好的天文馆软件，虽然仅提供一种版本，但支持多个订购方式，当前最新版本为Voyager 4.5，其中DVD价格$180，CD价格$125，CD Download价格$99，从上一大版本升级需要付费。  
+Redshift(redshiftsky.com/redshift-9/)表现也不错，价格更低一些，当前最新版本为Redshift 9，标准版价格仅€29，Premium价格€99。
 ###### 星图软件
 星图软件与天文馆软件不同，它虽然也能模拟你看到的天空，但视觉效果相差很多。但星图软件提供了一些更详细的信息。  
-The Earth Centered Universe是一个不错的星图软件，现在免费提供。  
+The Earth Centered Universe(nova-astro.com)是一个不错的星图软件，现在免费提供。  
 Cartes du Ciel是一个开源软件，适合拥有丰富经验的用户使用。  
 ###### 观测软件
 月球观测软件有许多，我们推荐Virtual Moon Atlas，能够提供强大的功能。
-深空观测软件我们推荐Deepsky Planner(Deepsky Planner9价格为$85)和AstroPlanner($45,存储介质需付费)，它们的筛选功能强大。SkyTools也不错，最新版本为SkyTools 4.1，Visual Professional价格为$179.95，Imaging价格为$199.95，Visual Standard Edition价格为$99.95，Standard+Real Time Observing价格为$139.95。
+深空观测软件我们推荐Deepsky Planner(knightware.biz/dsp/,Deepsky Planner9价格为$85)和AstroPlanner(AstroPlanner:www.astroplanner.net,$45,存储介质需付费)，它们的筛选功能强大。SkyTools(Skyhound:skyhound.com/order.html)也不错，最新版本为SkyTools 4.1，Visual Professional价格为$179.95，Imaging价格为$199.95，Visual Standard Edition价格为$99.95，Standard+Real Time Observing价格为$139.95。
 ###### 手机软件
 我们推荐为你的手机或平板电脑安装一些常用的软件，通常，这些软件都是天文馆软件。我们推荐你至少选择1-2款软件。  
 对于初学者，我们推荐便宜的Star Walk 2(starwalk.space)，它是一款相当华丽的软件，初学者一定会很喜欢。对于国内的初级入门爱好者，你也可以考虑是否选择Star Chart(中文名称:星图)(Escape Velocity limited:www.facebook.com/StarChart)。这些软件都支持中文，且均包含付费内购(虽然我们认为可能并不必要去购买升级包)。  
