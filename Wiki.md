@@ -68,8 +68,8 @@ company="株式会社 ビクセン"<br/>
 status=ok<br/>
 [[Vixen]威信(中国)](//global.vixen.co.jp/cn/)<br/>
 
-### [WILLIAM OPTICS]景德光学
-company="WILLIAM OPTICS"<br/>
+### [William Optics]景德光学
+company="William Optics"<br/>
 [[WILLIAM OPTICS]景德光学](//williamoptics.com)<br/>
 status=ok<br/>
 
