@@ -4,7 +4,9 @@
 [项目说明](..)<br/>
 ### 产品服务列表
 [产品服务主页](./Home)<br/>
+[活动](./Activity)<br/>
 [黑名单](./BlackRoom)<br/>
+[挑战](./Challenge)<br/>
 [产品测评](./Evaluation)<br/>
 [观测预报](./Forecast)<br/>
 [技术指导](./Guide)<br/>
