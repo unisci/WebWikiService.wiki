@@ -24,12 +24,16 @@ All rights reserved, infringement will be prosecuted. No part of this product ma
 4、一旦您访问我们提供的产品或服务，您即自动成为本产品的未注册用户。如需成为本产品的注册用户，请通过技术支持与我们联系。<br/>
 5、星月社保留所有权利与最终解释权。<br/>
 ## 服务列表
-### [黑名单](./BlackRoom)
-### [产品测评](./Evaluation)
-### [观测预报](./Forecast)
-### [技术指导](./Guide)
-### [公告](./Notice)
-### [知识库](./Wiki)
+[产品服务主页](./Home)<br/>
+[活动](./Activity)<br/>
+[黑名单](./BlackRoom)<br/>
+[挑战](./Challenge)<br/>
+[课程](./Course)<br/>
+[产品测评](./Evaluation)<br/>
+[观测预报](./Forecast)<br/>
+[技术指导](./Guide)<br/>
+[公告](./Notice)<br/>
+[知识库](./Wiki)<br/>
 ## 支持
 我们为您提供官方技术支持服务，您可以通过此链接访问该服务。<br/>
 [官方技术支持](../issues)<br/>
