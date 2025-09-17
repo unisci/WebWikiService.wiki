@@ -5,7 +5,7 @@
 ### 产品服务列表
 [产品服务主页](./Home)<br/>
 [活动](./Activity)<br/>
-[黑名单](./BlackRoom)<br/>
+[黑名单](./Blackroom)<br/>
 [挑战](./Challenge)<br/>
 [课程](./Course)<br/>
 [产品测评](./Evaluation)<br/>
