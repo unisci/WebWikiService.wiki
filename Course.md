@@ -8,7 +8,7 @@
 -[Stellarium软件课程](#Stellarium软件课程)<br/>
 -[TheSky软件课程](#TheSky软件课程)<br/>
 -[Starry Night软件课程](#StarryNight软件课程)<br/>
--[Cartes du Ciel软件课程](#Cartes du Ciel软件课程)<br/>
--[Virtual Moon Atlas软件课程](#Virtual Moon Atlas软件课程)<br/>
+-[Cartes-du-Ciel软件课程](#Cartes-du-Ciel软件课程)<br/>
+-[Virtual-Moon-Atlas软件课程](#Virtual-Moon-Atlas软件课程)<br/>
 -[ASIStudio软件课程](#Stellarium软件课程)<br/>
 -[SkySafari软件课程](#SkySafari软件课程)<br/>
