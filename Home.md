@@ -25,12 +25,12 @@
 4、一旦您访问我们提供的产品或服务，您即自动成为本产品的未注册用户。如需成为本产品的注册用户，请通过技术支持与我们联系。<br/>
 5、星月社保留所有权利与最终解释权。<br/>
 ## 服务列表
-[产品服务主页](./Home)<br/>
+[主页](./Home)<br/>
 [活动](./Activity)<br/>
 [黑名单](./Blackroom)<br/>
 [挑战](./Challenge)<br/>
 [课程](./Course)<br/>
-[产品测评](./Evaluation)<br/>
+[测评](./Evaluation)<br/>
 [观测预报](./Forecast)<br/>
 [技术指导](./Guide)<br/>
 [公告](./Notice)<br/>
