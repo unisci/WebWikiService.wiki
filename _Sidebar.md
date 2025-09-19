@@ -3,7 +3,7 @@
 ### 项目说明
 [项目说明](..)<br/>
 ### 产品服务列表
-[产品服务主页](./Home)<br/>
+[主页](./Home)<br/>
 [活动](./Activity)<br/>
 [黑名单](./Blackroom)<br/>
 [挑战](./Challenge)<br/>
