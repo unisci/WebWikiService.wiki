@@ -133,6 +133,7 @@
 #### 基础配置与说明
 ##### 软件配置
 请注意：所有设置完成后，均需要点击【File】-【Save】后才能生效，否则关闭后重新打开软件将不会生效。
+
 ### Virtual-Moon-Atlas软件课程
 #### 准备工作
 ##### 基础需求
@@ -147,6 +148,11 @@
 ##### 软件安装
 * 对于对于Windows操作系统：按照安装程序的要求进行安装。你可以自定义安装目录。
 * 对于Linux操作系统：安装方法请自行探索，遵照Linux软件安装规则命令安装。对于使用Linux操作系统的用户，我们默认你有必要的知识，故不再对安装方法进行赘述。
+#### 基础配置与说明
+##### 软件配置
+* 位置配置：点击【Configuration】，然后点击【General】选项卡，在【Observatory】处选择【Toppcentric】，然后在【Latitude】处配置纬度，在【Longitude】处配置经度，在【Altitude】处配置海拔；然后，在【Date/Time】处，勾选【Use Computer Date and Time】，在【Country】处选择国家，在【Time Zone】处选择时区。然后，在【Language】处选择语言。
+* 其它配置：点击【Configuration】，然后点击【Dtatbase】选项卡，全选；然后点击【Display】选项卡，全选；然后点击【Texture】选项卡，选择【Texture(standard texture selection)】；分别点击【Eyepieces】选项卡和【CCD】选项卡，删除原有配置，填写你的配置；然后点击【Printing】选项卡，勾选【Print the map】【Print the ephemeris】【Print the information】复选框。
+
 ## 摄影课程
 ### 对极轴
 #### 低精度·粗对极轴
