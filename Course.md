@@ -93,6 +93,21 @@
 * Linux AMD64需要Ubuntu18.04LTS+的AMDx86_64计算机，支持Ubuntu GUI和OpenGL
 * Linux ARM64(含运行Raspberry Pi OS的Raspberry Pi 4)，需要Ubuntu18+或Raspberry Pi
 * Linux ARM32(含运行Raspian的Raspberry Pi Model 3)，需要第三代Raspberry Pi设备(Raspberry Pi 3 Model B)，需要SanDisk Ultra PLUS 16GB或更大容量的microSD HC UHS-I卡，需要Raspberry Pi的5V电源
+##### 软件下载
+首先，请访问TheSky软件的官方网站(Software Bisque:www.bisque.com)，然后根据所需的操作系统购买，购买后根据官方提供的方式下载。  
+请注意：Stellarium采取Github CDN进行软件包分发，由于特殊原因，国内访问Github可能存在困难，请挑选网络连接较为稳定的时间段使用多线程下载器(例如IDM等)快速下载。
+* 请您根据自己的计算机和操作系统选择所需的版本。如需多操作系统支持，请从软件官网处购买【Multi-OS+】支持。
+##### 软件安装
+请根据TheSky软件的官方网站的用户指南手册进行安装。你可以自定义安装目录。
+#### 基础配置与说明
+##### 软件配置
+请注意：所有设置完成后，均需要点击【File】-【Save】后才能生效，否则关闭后重新打开软件将不会生效。
+* 位置设置：点击【Input】-【Location…】，然后再点击【Custom】，手动输入纬度(Latitude)、经度(Longitude)、时区(Time Zone)、海拔(Elevation)，然后点击【Close】关闭配置页面。
+* 显示设置：点击【Display】-【Command Center…】，然后点击【Chart Elements】选项卡，然后将除了【Constellation Drawing】之外的所有项目全选。
+* 天体信息设置：点击【Edit】-【Find】，然后点击【Labels】选项卡，然后全选所有项目。
+* 视场设置：点击【Orientation】-【Celestial Sphere】设置为天球模式(【Terrestial Sphere】为地球圆球体模式，选择【Free Rotation】进入自由旋转模式)，然后再在点击【Orientation】-【Zoom To】选择最大视场【Maximum】(235°×235°)。
+* 时间设置：点击【Tools】-【Time Skip】-【Use Computer's Clock】，将时间设置为当前时间。
+* 快捷菜单栏设置：在菜单栏上鼠标右击，可设置快捷菜单栏。
 ### Starry-Night软件课程
 #### 准备工作
 ##### 基础需求
