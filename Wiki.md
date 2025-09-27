@@ -159,7 +159,7 @@ url="ap-i.net/skychart"
 status=ok  
 
 ### [Virtual Moon Atlas]  
-url="www.ap-i.net/avl/fr/start"  
+url="www.ap-i.net/avl/en/start"  
 status=ok  
 
 ### [EQMOD]
