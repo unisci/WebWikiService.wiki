@@ -139,16 +139,14 @@
 * 操作系统：Windows7/8/10/11，或Linux
 * 显卡：支持OpenGL的显卡
 ##### 软件下载
-首先，请访问Virtual Moon Atlas软件的官方网站(Virtual Moon:www.ap-i.net/avl/en/start)，然后点击【Download it free!】，在【Software】处按需下载。  
-请注意：Cartes du Ciel采取SourceForge CDN进行软件包分发，由于特殊原因，国内访问SourceForge可能存在困难，请挑选网络连接较为稳定的时间段使用多线程下载器(例如IDM等)快速下载。
-* 对于Windows操作系统：任意32位操作系统请下载【Windows 32bit setup】，任意64位操作系统请下载【Windows 64bit setup】。
-* 对于Macintosh电脑(MacOS操作系统)，请下载【Mac OS X x86_64】。
-* 对于Linux操作系统，使用Ubuntu或Debian操作系统的用户请下载【Linux Deb 32bit】或【Linux Deb 64bit】，使用CentOS或CentOS Stream操作系统的用户请下载【Linux RPM 32bit】或【Linux RPM 64bit】，使用Raspberry Pi操作系统的用户请下载【RPi ARM Deb 32bit】或【RPi ARM Deb 64bit】，使用FreeBSD操作系统的用户请下载【FreeBSD 64bit】。
+首先，请访问Virtual Moon Atlas软件的官方网站(Virtual Moon:www.ap-i.net/avl/en/start)，然后点击【Download it free!】，在【Basic Software】处按需下载。  
+请注意：Virtual Moon Atlas采取SourceForge CDN进行软件包分发，由于特殊原因，国内访问SourceForge可能存在困难，请挑选网络连接较为稳定的时间段使用多线程下载器(例如IDM等)快速下载。
+* 对于Windows操作系统：请下载【Windows】。
+* 对于Linux操作系统：请下载【Linux basic data】。
 * 对于其它操作系统，我们视为是具有必要的计算机知识的用户，请您根据自己的计算机和操作系统选择所需的版本。
 ##### 软件安装
-* 对于对于Windows和macOS操作系统：按照安装程序的要求进行安装。你可以自定义安装目录。
+* 对于对于Windows操作系统：按照安装程序的要求进行安装。你可以自定义安装目录。
 * 对于Linux操作系统：安装方法请自行探索，遵照Linux软件安装规则命令安装。对于使用Linux操作系统的用户，我们默认你有必要的知识，故不再对安装方法进行赘述。
-
 ## 摄影课程
 ### 对极轴
 #### 低精度·粗对极轴
