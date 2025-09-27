@@ -47,9 +47,9 @@
 * 对于Windows操作系统：Windows7和Windows8请下载【Windows x86_64 Qt5 Windows 7+】，Windows10和Windows11请下载【Windows x86_64 Qt6 Windows 10+】。
 * 对于Macintosh电脑(MacOS操作系统)，请下载【macOS 11.0+ Qt6 universal】。
 * 对于Linux操作系统，请下载【Linux amd64 Qt5 AppImage】。
-* 对于其它操作系统，我们视为您是计算机科学类专业的用户，请您根据自己的计算机和操作系统选择所需的版本。
+* 对于其它操作系统，我们视为您是具有必要的计算机知识的用户，请您根据自己的计算机和操作系统选择所需的版本。
 ##### 软件安装
-* 对于对于Windows和macOS操作系统：按照安装程序的要求进行安装。
+* 对于对于Windows和macOS操作系统：按照安装程序的要求进行安装。你可以自定义安装目录。
 * 对于Linux操作系统：直接运行，无需安装。
 #### 基础配置与说明
 ##### 程序说明
@@ -94,7 +94,7 @@
 * Linux ARM64(含运行Raspberry Pi OS的Raspberry Pi 4)，需要Ubuntu18+或Raspberry Pi
 * Linux ARM32(含运行Raspian的Raspberry Pi Model 3)，需要第三代Raspberry Pi设备(Raspberry Pi 3 Model B)，需要SanDisk Ultra PLUS 16GB或更大容量的microSD HC UHS-I卡，需要Raspberry Pi的5V电源
 ##### 软件下载
-首先，请访问TheSky软件的官方网站(Software Bisque:www.bisque.com)，然后根据所需的操作系统购买，购买后根据官方提供的方式下载。  
+请知悉：TheSky软件为付费闭源软件。首先，请访问TheSky软件的官方网站(Software Bisque:www.bisque.com)，然后根据所需的操作系统购买，购买后才能根据官方提供的方式下载。  
 请注意：Stellarium采取Github CDN进行软件包分发，由于特殊原因，国内访问Github可能存在困难，请挑选网络连接较为稳定的时间段使用多线程下载器(例如IDM等)快速下载。
 * 请您根据自己的计算机和操作系统选择所需的版本。如需多操作系统支持，请从软件官网处购买【Multi-OS+】支持。
 ##### 软件安装
@@ -120,11 +120,35 @@
 #### 准备工作
 ##### 基础需求
 * 操作系统：Windows的64位或32位操作系统，按照有Intel处理器的Mac OS X(不含PPC)且运行Mac OS X 10.6+，Debian GNU/Linux，或Fedora，或Linux Megera操作系统。
+##### 软件下载
+首先，请访问Cartes du Ciel软件的官方网站(ap-i.net/skychart)，然后点击【Download stable version】，在【Software】处按需下载。  
+请注意：Cartes du Ciel采取SourceForge CDN进行软件包分发，由于特殊原因，国内访问SourceForge可能存在困难，请挑选网络连接较为稳定的时间段使用多线程下载器(例如IDM等)快速下载。
+* 对于Windows操作系统：任意32位操作系统请下载【Windows 32bit setup】，任意64位操作系统请下载【Windows 64bit setup】。
+* 对于Macintosh电脑(MacOS操作系统)，请下载【Mac OS X x86_64】。
+* 对于Linux操作系统，使用Ubuntu或Debian操作系统的用户请下载【Linux Deb 32bit】或【Linux Deb 64bit】，使用CentOS或CentOS Stream操作系统的用户请下载【Linux RPM 32bit】或【Linux RPM 64bit】，使用Raspberry Pi操作系统的用户请下载【RPi ARM Deb 32bit】或【RPi ARM Deb 64bit】，使用FreeBSD操作系统的用户请下载【FreeBSD 64bit】。
+* 对于其它操作系统，我们视为是具有必要的计算机知识的用户，请您根据自己的计算机和操作系统选择所需的版本。
+##### 软件安装
+* 对于对于Windows和macOS操作系统：按照安装程序的要求进行安装。你可以自定义安装目录。
+* 对于Linux操作系统：安装方法请自行探索，遵照Linux软件安装规则命令安装。对于使用Linux操作系统的用户，我们默认你有必要的知识，故不再对安装方法进行赘述。
+#### 基础配置与说明
+##### 软件配置
+请注意：所有设置完成后，均需要点击【File】-【Save】后才能生效，否则关闭后重新打开软件将不会生效。
 ### Virtual-Moon-Atlas软件课程
 #### 准备工作
 ##### 基础需求
 * 操作系统：Windows7/8/10/11，或Linux
 * 显卡：支持OpenGL的显卡
+##### 软件下载
+首先，请访问Virtual Moon Atlas软件的官方网站(Virtual Moon:www.ap-i.net/avl/en/start)，然后点击【Download it free!】，在【Software】处按需下载。  
+请注意：Cartes du Ciel采取SourceForge CDN进行软件包分发，由于特殊原因，国内访问SourceForge可能存在困难，请挑选网络连接较为稳定的时间段使用多线程下载器(例如IDM等)快速下载。
+* 对于Windows操作系统：任意32位操作系统请下载【Windows 32bit setup】，任意64位操作系统请下载【Windows 64bit setup】。
+* 对于Macintosh电脑(MacOS操作系统)，请下载【Mac OS X x86_64】。
+* 对于Linux操作系统，使用Ubuntu或Debian操作系统的用户请下载【Linux Deb 32bit】或【Linux Deb 64bit】，使用CentOS或CentOS Stream操作系统的用户请下载【Linux RPM 32bit】或【Linux RPM 64bit】，使用Raspberry Pi操作系统的用户请下载【RPi ARM Deb 32bit】或【RPi ARM Deb 64bit】，使用FreeBSD操作系统的用户请下载【FreeBSD 64bit】。
+* 对于其它操作系统，我们视为是具有必要的计算机知识的用户，请您根据自己的计算机和操作系统选择所需的版本。
+##### 软件安装
+* 对于对于Windows和macOS操作系统：按照安装程序的要求进行安装。你可以自定义安装目录。
+* 对于Linux操作系统：安装方法请自行探索，遵照Linux软件安装规则命令安装。对于使用Linux操作系统的用户，我们默认你有必要的知识，故不再对安装方法进行赘述。
+
 ## 摄影课程
 ### 对极轴
 #### 低精度·粗对极轴
