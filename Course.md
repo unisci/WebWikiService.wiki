@@ -83,11 +83,16 @@
 ### TheSky软件课程
 #### 准备工作
 ##### 基础需求
-请先确认您的计算机满足基础需求。  
-* 操作系统：
-* 内存：
-* 显卡：
-* 存储空间：
+请先确认您的计算机满足基础需求。 
+* 操作系统：Windows10/11+，或macOS11-14，或Linux
+* 内存：Windows和macOS操作系统需要16GB+(至少需要4GB)，Linux操作系统需要4GB+
+* 显示器：1024×600
+* 显卡：Windows需要128MB，macOS需要64MB
+* 存储空间：16GB+
+* 输入设备：鼠标、键盘
+* Linux AMD64需要Ubuntu18.04LTS+的AMDx86_64计算机，支持Ubuntu GUI和OpenGL
+* Linux ARM64(含运行Raspberry Pi OS的Raspberry Pi 4)，需要Ubuntu18+或Raspberry Pi
+* Linux ARM32(含运行Raspian的Raspberry Pi Model 3)，需要第三代Raspberry Pi设备(Raspberry Pi 3 Model B)，需要SanDisk Ultra PLUS 16GB或更大容量的microSD HC UHS-I卡，需要Raspberry Pi的5V电源
 ### Starry-Night软件课程
 #### 准备工作
 ##### 基础需求
@@ -99,6 +104,7 @@
 ### Cartes-du-Ciel软件课程
 #### 准备工作
 ##### 基础需求
+Windows操作系统：
 
 ### Virtual-Moon-Atlas软件课程
 #### 准备工作
