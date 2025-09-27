@@ -104,8 +104,7 @@
 ### Cartes-du-Ciel软件课程
 #### 准备工作
 ##### 基础需求
-Windows操作系统：
-
+* 操作系统：Windows的64位或32位操作系统，按照有Intel处理器的Mac OS X(不含PPC)且运行Mac OS X 10.6+，Debian GNU/Linux，或Fedora，或Linux Megera操作系统。
 ### Virtual-Moon-Atlas软件课程
 #### 准备工作
 ##### 基础需求
