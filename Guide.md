@@ -277,7 +277,7 @@ Redshift(redshiftsky.com/redshift-9/)表现也不错，价格更低一些，当�
 The Earth Centered Universe(nova-astro.com)是一个不错的星图软件，现在免费提供。  
 Cartes du Ciel(ap-i.net/skychart)是一个开源软件，适合拥有丰富经验的用户使用。  
 ###### 观测软件
-月球观测软件有许多，我们推荐Virtual Moon Atlas(Virtual Moon:www.ap-i.net/avl/fr/start)，能够提供强大的功能。
+月球观测软件有许多，我们推荐Virtual Moon Atlas(Virtual Moon:www.ap-i.net/avl/en/start)，能够提供强大的功能。
 深空观测软件我们推荐Deepsky Planner(knightware.biz/dsp/,Deepsky Planner9价格为$85)和AstroPlanner(AstroPlanner:www.astroplanner.net,$45,存储介质需付费)，它们的筛选功能强大。SkyTools(Skyhound:skyhound.com/order.html)也不错，最新版本为SkyTools 4.1，Visual Professional价格为$179.95，Imaging价格为$199.95，Visual Standard Edition价格为$99.95，Standard+Real Time Observing价格为$139.95。
 ###### 手机软件
 我们推荐为你的手机或平板电脑安装一些常用的软件，通常，这些软件都是天文馆软件。我们推荐你至少选择1-2款软件。  
