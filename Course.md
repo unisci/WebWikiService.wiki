@@ -22,10 +22,10 @@
 **普通用户仅安装(推荐)：**
 * [Microsoft Office](www.office.com)
 * [Microsoft Visual C++ Redistributable](learn.microsoft.com/cpp/windows/latest-supported-vc-redist/)
+* [Java](www.java.com/download)
 
 **仅高级用户请安装(如果你不懂，请不要安装这些东西中的任何一个！)：**  
 针对高级用户，我们默认你知道这些东西如何安装，我们将不再赘述。  
-* [Java](www.java.com/download)
 * [JDK](www.oracle.com/java/technologies/downloads)
 * [Node](nodejs.org/download)
 * [Visual Studio Code](code.visualstudio.com/download)
