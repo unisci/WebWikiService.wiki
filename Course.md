@@ -20,18 +20,17 @@
 ### 环境安装
 请注意，这些环境可能不是必须的，但是我们推荐你考虑安装它们。  
 **普通用户仅安装(推荐)：**
-* Microsoft Office
-* Microsoft Visual C++ Redistributable
-
-**高级用户请安装(如果你不懂，请务必不要安装这些东西中的任何一个！)：**
+* [Microsoft Office](www.office.com)
+* [Microsoft Visual C++ Redistributable](learn.microsoft.com/cpp/windows/latest-supported-vc-redist/)
+**仅高级用户请安装(如果你不懂，请不要安装这些东西中的任何一个！)：**  
 针对高级用户，我们默认你知道这些东西如何安装，我们将不再赘述。  
-* Java
-* JDK
-* Node
-* Visual Studio Code
-* Python
-* Octave
-* GoLong
+* [Java](www.java.com/download)
+* [JDK](www.oracle.com/java/technologies/downloads)
+* [Node](nodejs.org/download)
+* [Visual Studio Code](code.visualstudio.com/download)
+* [Python](www.python.org/downloads)
+* [Octave](www.octave.org/download)
+* [GoLong](go.dev/dl)
 ### Stellarium软件课程
 #### 准备工作
 ##### 基础需求
@@ -134,9 +133,8 @@
 ##### 软件配置
 请注意：所有设置完成后，均需要点击【Setup(设置)】-【Save configuration now(现在保存设置)】后才能生效，否则关闭后重新打开软件将不会生效。推荐勾选【Save configuration on exit(退出时保存设置)】，这样就不需反复手动保存设置了。在设置中进行操作时，在切换选项卡前必须选择【Apply(应用)】或【(Ok)】以保存设置效果。
 * 一般设置：点击【Setup(设置)】-【All configuration options…(所有设置)】，然后在【General(一般)】中的【Language(语言)】选项卡中，勾选你所需要的语言复选框(只能选择1种语言)，然后再选择【Apply(应用)】。然后，在【Telescope(望远镜)】选项卡中，【Telescope settings(望远镜设置)】-【Select the telescope interface(选择望远镜接口)】处，选择【ASCOM】模式(如果你有必要选择其它模式，请根据自己的需要选择对应的模式)。在【一般】选项卡中，勾选【Screen resolution】中的【Adjust the window size to the DPI】。在【Server(服务器)】选项卡中，勾选【TCP/IP server(TCP/IP服务器)】中的【Use TCP/IP server(使用TCP/IP服务器)】和【Client connection keep alive(客户端连接保持活动)】，并将其中的【Server IP interface(服务器IP接口)】配置为【127.0.0.1】，并将【Server IP port(服务器IP端口)】配置为【3292】，然后勾选【Coordinate system to use with clients】中的【Current chart coordinate system】。
-* 时间及地点设置：点击【Setup(设置)】-【All configuration options…(所有设置)】，然后在【Date/time(日期和时间)】中的【Date/time(日期和时间)】选项卡中，勾选【Use system time(UT)(使用系统时间(协调世界时))】，然后勾选【Auto-refresh 】，并设置为10秒。
-
-
+* 时间设置：点击【Setup(设置)】-【All configuration options…(所有设置)】，然后在【Date/time(日期和时间)】中的【Date/time(日期和时间)】选项卡中，勾选【Use system time(UT)(使用系统时间(协调世界时))】，然后勾选【Auto-refresh(自动刷新)】，并设置为每隔【10】秒。
+* 地点设置：点击【Setup(设置)】-【All configuration options…(所有设置)】，然后在【Observatory(观测地点)】中的【Observatory(观测地点)】选项卡中，输入经纬度或选择地点，然后再在【Time Zone(时区)】中勾选【Country timezone(国家时区)】，选择所需的选项。也可使用【Internet localization(互联网定位)】快速设置。在【Horizon(地平线)】选项卡中，勾选【使用地平线颜色填充】【Show 0d horizon line】【显示地平线下的天体】。
 ### Virtual-Moon-Atlas软件课程
 #### 准备工作
 ##### 基础需求
