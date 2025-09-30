@@ -26,12 +26,12 @@
 
 **仅高级用户请安装(如果你不懂，请不要安装这些东西中的任何一个！)：**  
 针对高级用户，我们默认你知道这些东西如何安装，我们将不再赘述。  
+* [GoLong](go.dev/dl)
 * [JDK](www.oracle.com/java/technologies/downloads)
 * [Node](nodejs.org/download)
-* [Visual Studio Code](code.visualstudio.com/download)
-* [Python](www.python.org/downloads)
 * [Octave](www.octave.org/download)
-* [GoLong](go.dev/dl)
+* [Python](www.python.org/downloads)
+* [Visual Studio Code](code.visualstudio.com/download)
 ### Stellarium软件课程
 #### 准备工作
 ##### 基础需求
