@@ -95,7 +95,7 @@
 * Linux ARM32(含运行Raspian的Raspberry Pi Model 3)，需要第三代Raspberry Pi设备(Raspberry Pi 3 Model B)，需要SanDisk Ultra PLUS 16GB或更大容量的microSD HC UHS-I卡，需要Raspberry Pi的5V电源
 ##### 软件下载
 请知悉：TheSky软件为付费闭源软件。首先，请访问TheSky软件的官方网站(Software Bisque:www.bisque.com)，然后根据所需的操作系统购买，购买后才能根据官方提供的方式下载。  
-请注意：Stellarium采取Github CDN进行软件包分发，由于特殊原因，国内访问Github可能存在困难，请挑选网络连接较为稳定的时间段使用多线程下载器(例如IDM等)快速下载。
+请注意：因Software Bisque采取Amazon CDN进行软件包分发，由于特殊原因，国内访问网站可能存在困难，请挑选网络连接较为稳定的时间段使用多线程下载器(例如IDM等)快速下载。
 * 请您根据自己的计算机和操作系统选择所需的版本。如需多操作系统支持，请从软件官网处购买【Multi-OS+】支持。
 ##### 软件安装
 请根据TheSky软件的官方网站的用户指南手册进行安装。你可以自定义安装目录。
