@@ -175,18 +175,19 @@
 ## 示例教程课程
 ### 信达小黑摄影课
 #### 配件选购
+
 * 信达(Sky-Watcher)的BKP150750EQ3钢脚(国外用户为BK P15075 EQ3 w/steel tripod)<br/>
 如有需要，可以分别购买：<br/>
 ※信达(Sky-Watcher)的EQ3D钢脚(国外用户为EQ3 mount with steel triopd)赤道仪<br/>
 ※信达(Sky-Watcher)的BKP150750 OTA(国外用户为BK150PDS)<br/>
+需要说明的是，对于摄影用户，你也可以直接购买信达(Sky-Watcher)的Quattro 150P，这是摄影版本的小黑。但我们建议你直接购买信达小黑，然后自行对信达小黑进行改装或选配。<br/>
 * 信达(Sky-Watcher)的EQ3双轴电跟(国外用户为DMD-EQ3)
 * 佳能(Canon)的单反数码相机(以EOS 70D为例)
 * 支持点烟器插头的12V移动电源(国内用户可选星特朗(Celestron)的PowerTank 7，国外用户可选星特朗(Celestron)的PowerTank 17)或输出直流12V的电源适配器(国外用户可选信达(Sky-Watcher)的AC/DC Adapter for ScyScan GoTo Mount或星特朗(Celestron)的AC Adapter - 5 Amp；前者能提供13.7V 4A的输出，后者能提供12V 5A的输出)
-
 * 任意运行Windows操作系统的计算机(强烈不推荐使用MacOS)(此项默认每个人都有)
 
 
+选配()：
+* 信达(Sky-Watcher)的HEQ5 Pro赤道仪，或星特朗(Celestron)的AVX赤道仪
 * 振旺(ZWO)的行星相机(以ASI662MC为例，导星相机亦可)
 * 振旺(ZWO)的深空冷冻相机(以ASI585MC-P)为例
-* 信达(Sky-Watcher)的HEQ5 Pro赤道仪
-需要说明的是，对于摄影用户，你可以直接购买信达(Sky-Watcher)的Quattro 150P，这是摄影版本的小黑。一般，我们建议你直接购买信达小黑，然后需要自行对小黑进行改装或选配。
