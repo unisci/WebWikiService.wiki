@@ -185,8 +185,6 @@
 * 支持点烟器插头的12V移动电源(国内用户可选星特朗(Celestron)的PowerTank 7，国外用户可选星特朗(Celestron)的PowerTank 17)或输出直流12V的电源适配器(国外用户可选信达(Sky-Watcher)的AC/DC Adapter for ScyScan GoTo Mount或星特朗(Celestron)的AC Adapter - 5 Amp；前者能提供13.7V 4A的输出，后者能提供12V 5A的输出)
 * 佳能(Canon)的单反数码相机(以EOS 70D为例)(此项默认每个人都有)
 * 任意运行Windows操作系统的计算机(强烈不推荐使用MacOS)(此项默认每个人都有)
-
-
 #### 信达小黑的改装
 
 ### 中级摄影课
@@ -194,13 +192,16 @@
 * 锐星(Askar)的103APO复消色差折射式望远镜
 * 振旺(ZWO)的谐波赤道仪AM3(或AM5)(推荐)<br/>
 ※也可选用：信达(Sky-Watcher)的HEQ5 Pro赤道仪，或星特朗(Celestron)的AVX赤道仪<br/>
+* 103APO 1x 全画幅平场镜
+* 103APO 0.6x 全画幅减焦镜
 * 振旺(ZWO)的工控主机盒子ASIAIR Plus(或ASIAIR Mini)
 * 振旺(ZWO)的彩色行星相机(以ASI662MC为例)
 * 振旺(ZWO)的彩色深空冷冻相机(以ASI585MC-P为例)
-* OAG离轴导星器
+* 振旺(ZWO)的OAG离轴导星器
 ### 高级摄影课
 ##### 配件选购
 * 锐星(Askar)的107PHQ复消色差折射式望远镜
+* 107PHQ/130PHQ/151PHQ 0.7x 通用减焦镜
 * 信达(Sky-Watcher)的HEQ5 Pro赤道仪，或星特朗(Celestron)的AVX赤道仪
 * 振旺(ZWO)的导星相机(以ASI174MINI为例)(可用任一行星相机替代使用)
 * 振旺(ZWO)的彩色行星相机(以ASI585MC为例)
@@ -209,4 +210,5 @@
 * 振旺(ZWO)的黑白深空冷冻相机(以ASI294MM Pro为例)
 * 振旺(ZWO)的电动滤镜轮(EFW)
 * 夜湾(Wanderer)的相机旋转器(以WandererRatator R2 Mini为例)
-* 滤镜(LRGBHSO)
+* 滤镜(LRGBHSO)(以Antila为例)
+* 导星镜
