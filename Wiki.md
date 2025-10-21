@@ -98,7 +98,7 @@ type=ccd<br/>
 company="光速视觉(北京)科技有限公司"  
 [QHYCCD](//www.qhyccd.cn)<br/>
 status=ok<br/>
-[QHYCCD(国际)]www.qhyccd.com)<br/>
+[QHYCCD(国际)](//www.qhyccd.com)<br/>
 type=ccd<br/>
 
 ### [QSI]量子科学照相
