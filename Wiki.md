@@ -126,6 +126,13 @@ status=ok<br/>
 [[PlayerOne]头号玩家(国际)](//player-one-astronomy.com)<br/>
 type=ccd<br/>
 
+### [ToupTek]图谱
+company="杭州图谱光电科技有限公司"<br/>
+[[ToupTek]图谱](//www.touptek-astro.com.cn)<br/>
+status=ok<br/>
+[[ToupTek]图谱(国际)](//www.touptek-astro.com)<br/>
+type=ccd<br/>
+
 ### [Tele Vue]
 company="Tele Vue Optics"<br/>
 [Tele Vue](//www.televue.com)<br/>
