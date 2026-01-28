@@ -164,32 +164,32 @@ type=mounts
 #### 星图
 [Cartes du Ciel](//ap-i.net/skychart)<br/>
 #### 月球模拟
-[Virtual Moon Atlas](//www.ap-i.net/avl/en/start)</br>
+[Virtual Moon Atlas](//www.ap-i.net/avl/en/start)<br/>
 ### 导星
-[EQMOD](//eq-mod.sourceforge.net/downloadindex.html)</br>
+[EQMOD](//eq-mod.sourceforge.net/downloadindex.html)<br/>
 [PHD2](//openphdguiding.org)</br>
 ### 文件管理
-[Observatory](//codeobsession.com/observatory)</br>
+[Observatory](//codeobsession.com/observatory)<br/>
 ### 拍摄
 #### 流星拍摄
-[ALLSKEYE](//www.allskeye.com)</br>
-[UFOCapture](//sonotaco.com/soft/e_index.html)</br>
-[HandyAVI](//www.azcendant.com)</br>
+[ALLSKEYE](//www.allskeye.com)<br/>
+[UFOCapture](//sonotaco.com/soft/e_index.html)<br/>
+[HandyAVI](//www.azcendant.com)<br/>
 #### 行星拍摄
-[FireCapture](//www.firecapture.de)</br>
-[SharpCap](//www.sharpcap.co.uk)</br>
+[FireCapture](//www.firecapture.de)<br/>
+[SharpCap](//www.sharpcap.co.uk)<br/>
 #### 深空拍摄
-[APT](//astrophotography.app)</br>
-[Voyager](//software.starkeeper.it)</br>
-[MaximDL](//www.cyanogen.com/product/maxim-dl/)</br>
-[Nighttime Imaging 'N' Astronomy(N.I.N.A)](//nighttime-imaging.eu)</br>
-[SGP](//www.sequencegeneratorpro.com/sgpro/)</br>
+[APT](//astrophotography.app)<br/>
+[Voyager](//software.starkeeper.it)<br/>
+[MaximDL](//www.cyanogen.com/product/maxim-dl/)<br/>
+[Nighttime Imaging 'N' Astronomy(N.I.N.A)](//nighttime-imaging.eu)<br/>
+[SGP](//www.sequencegeneratorpro.com/sgpro/)<br/>
 ### 后期图像处理
 #### 行星后期
-[Registax](//www.astronomie.be/registax/download.html)</br>
-[WinJUPOS](//jupos.org/gh/download.htm)</br>
+[Registax](//www.astronomie.be/registax/download.html)<br/>
+[WinJUPOS](//jupos.org/gh/download.htm)<br/>
 #### 深空后期
-[DeepSkyStacker](//deepskystacker.free.fr/english/index.html)</br>
-[Siril](//siril.org)</br>
-[PixInsight](//pixinsight.com)</br>
-[StarTools](//www.startools.org)</br>
+[DeepSkyStacker](//deepskystacker.free.fr/english/index.html)<br/>
+[Siril](//siril.org)<br/>
+[PixInsight](//pixinsight.com)<br/>
+[StarTools](//www.startools.org)<br/>
