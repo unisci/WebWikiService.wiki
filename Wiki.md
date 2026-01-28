@@ -146,105 +146,50 @@ status=ok<br/>
 [[Pentax]宾得(中国)](//www.ricoh-imaging.com.cn/china/products/binoculars/eye/)<br/>
 type=eyepieces  
 
+### [Paramount]派拉蒙
+company="Software Bisque"<br/>
+[[Paramount]派拉蒙](//www.bisque.com/prodect-category/mounts/)<br/>
+status=ok<br/>
+type=mounts
+
 ## Software软件
 
-### [TheSkyX]  
-company="Software Bisque"  
-url="www.bisque.com"  
-status=ok  
-
-### [StarryNight]  
-url="www.starrynight.com"  
-status=ok   
-
-### [Stellarium]  
-url="stellarium.org/zh_CN/"  
-status=ok  
-
-### [Cartes du Ciel]  
-url="ap-i.net/skychart"  
-status=ok  
-
-### [Virtual Moon Atlas]  
-url="www.ap-i.net/avl/en/start"  
-status=ok  
-
-### [EQMOD]
-url="eq-mod.sourceforge.net/downloadindex.html"  
-status=ok  
-
-### [ASCOM]
-url="www.ascom-standards.org"  
-status=ok  
-
-### [PHD2]
-url="openphdguiding.org"  
-status=ok  
-
-### [Observatory]
-url="codeobsession.com/observatory"  
-status=ok  
-
-### [ALLSKEYE]
-url="www.allskeye.com"  
-status=ok  
-
-### [UFOCapture]
-url="sonotaco.com/soft/e_index.html"  
-status=ok  
-
-### [HandyAVI]
-url="www.azcendant.com"  
-status=ok  
-
-### [FireCapture]
-url="www.firecapture.de"
-status=ok
-
-### [SharpCap]
-url="www.sharpcap.co.uk"  
-status=ok  
-
-### [APT]
-url="astrophotography.app"  
-status=ok  
-
-### [Voyager]
-url="software.starkeeper.it"  
-status=ok  
-
-### [MaximDL]
-url="www.cyanogen.com/product/maxim-dl/"  
-status=ok  
-
-### [Nighttime Imaging 'N' Astronomy(N.I.N.A)]
-url="nighttime-imaging.eu"  
-status=ok  
-
-### [SGP]
-url="www.sequencegeneratorpro.com/sgpro/"  
-status=ok
-
-### [Registax]
-url="www.astronomie.be/registax/download.html"  
-status=ok
-
-### [WinJUPOS]
-url="jupos.org/gh/download.htm"  
-status=ok
-
-### [DeepSkyStacker]
-url="deepskystacker.free.fr/english/index.html"  
-status=ok
-
-### [Siril]
-url="siril.org"  
-status=ok
-
-### [PixInsight]
-url="pixinsight.com"  
-status=ok
-
-### [StarTools]
-url="www.startools.org"  
-status=ok
+### 平台
+[ASCOM](//www.ascom-standards.org)
+### 电子星图
+#### 天空模拟
+[TheSkyX](//www.bisque.com/prodect-category/modules)<br/>
+[StarryNight](//www.starrynight.com)<br/>
+[Stellarium](//stellarium.org/zh_CN/)<br/>
+#### 星图
+[Cartes du Ciel](//ap-i.net/skychart)<br/>
+#### 月球模拟
+[Virtual Moon Atlas](//www.ap-i.net/avl/en/start)</br>
+### 导星
+[EQMOD](//eq-mod.sourceforge.net/downloadindex.html)</br>
+[PHD2](//openphdguiding.org)</br>
+### 文件管理
+[Observatory](//codeobsession.com/observatory)</br>
+### 拍摄
+#### 流星拍摄
+[ALLSKEYE](//www.allskeye.com)</br>
+[UFOCapture](//sonotaco.com/soft/e_index.html)</br>
+[HandyAVI](//www.azcendant.com)</br>
+#### 行星拍摄
+[FireCapture](//www.firecapture.de)</br>
+[SharpCap](//www.sharpcap.co.uk)</br>
+#### 深空拍摄
+[APT](//astrophotography.app)</br>
+[Voyager](//software.starkeeper.it)</br>
+[MaximDL](//www.cyanogen.com/product/maxim-dl/)</br>
+[Nighttime Imaging 'N' Astronomy(N.I.N.A)](//nighttime-imaging.eu)</br>
+[SGP](//www.sequencegeneratorpro.com/sgpro/)</br>
+### 后期图像处理
+#### 行星后期
+[Registax](//www.astronomie.be/registax/download.html)</br>
+[WinJUPOS](//jupos.org/gh/download.htm)</br>
+#### 深空后期
+[DeepSkyStacker](//deepskystacker.free.fr/english/index.html)</br>
+[Siril](//siril.org)</br>
+[PixInsight](//pixinsight.com)</br>
+[StarTools](//www.startools.org)</br>
