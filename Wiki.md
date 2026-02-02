@@ -160,13 +160,13 @@ type=filter
 
 ## [Antlia]
 company="Antlia Filter"<br/>
-[[Optolong]](//www.antliafilter.com)<br/>
+[[Antlia]](//www.antliafilter.com)<br/>
 status=ok<br/>
 type=filter
 
 ## [Chroma]
 company="Chroma Technonogy Corp."<br/>
-[[Optolong]](//www.chroma.com)<br/>
+[[Chroma]](//www.chroma.com)<br/>
 status=ok<br/>
 type=filter
 
