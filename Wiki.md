@@ -153,20 +153,20 @@ status=ok<br/>
 type=mounts
 
 ## [Optolong]宇隆
-company="昆明宇隆广电技术有限公司"
-[[Optolong]宇隆](//optplong.cn)
+company="昆明宇隆广电技术有限公司"<br/>
+[[Optolong]宇隆](//optplong.cn)<br/>
 status=ok<br/>
 type=filter
 
 ## [Antlia]
-company="Antlia Filter"
-[[Optolong]](//www.antliafilter.com)
+company="Antlia Filter"<br/>
+[[Optolong]](//www.antliafilter.com)<br/>
 status=ok<br/>
 type=filter
 
 ## [Chroma]
-company="Chroma Technonogy Corp."
-[[Optolong]](//www.chroma.com)
+company="Chroma Technonogy Corp."<br/>
+[[Optolong]](//www.chroma.com)<br/>
 status=ok<br/>
 type=filter
 
