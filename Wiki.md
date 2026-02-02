@@ -152,6 +152,24 @@ company="Software Bisque"<br/>
 status=ok<br/>
 type=mounts
 
+## [Optolong]宇隆
+company="昆明宇隆广电技术有限公司"
+[[Optolong]宇隆](//optplong.cn)
+status=ok<br/>
+type=filter
+
+## [Antlia]
+company="Antlia Filter"
+[[Optolong]](//www.antliafilter.com)
+status=ok<br/>
+type=filter
+
+## [Chroma]
+company="Chroma Technonogy Corp."
+[[Optolong]](//www.chroma.com)
+status=ok<br/>
+type=filter
+
 ## Software软件
 
 ### 平台
