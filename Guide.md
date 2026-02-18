@@ -172,27 +172,35 @@
 #### 推荐的独立式托架
 前面我们讲解了推荐的望远镜，其中，有一些望远镜是只包含光学镜筒的，你需要购买单独的独立式托架使用。这些独立式托架分为经纬仪和赤道仪。经纬仪的工作方式是方位角与高度角，赤道仪的工作方式是赤经和赤纬。其中，如果需要进行长时间曝光摄影，经纬仪需要相机旋转器(CAA)消除场旋，赤道仪需要对准极轴。
 ##### 入门级赤道仪(载重5千克以下)
-* 信达(Sky-Watcher)的EQ1(国内不提供)：即Sky-Watcher EQ1 mount with aluminum tripod，载重3.2千克。需要注意的是，该赤道仪不直接支持鸠尾板。
-* 信达(Sky-Watcher)的EQ2(国内不提供)：即Sky-Watcher EQ2 mount with aluminum tripod，载重4.1千克。需要注意的是，该赤道仪不直接支持鸠尾板。EQ2还有一个特别的版本为Sky-Watcher NEQ2 mount with steel tripod，支持鸠尾板(单螺丝固定)。
+* 信达(Sky-Watcher)的EQ1(※手动)(国内不提供)：即Sky-Watcher EQ1 mount with aluminum tripod，载重3.2千克。需要注意的是，该赤道仪不直接支持鸠尾板。
+* 信达(Sky-Watcher)的EQ2(※手动)(国内不提供)：即Sky-Watcher EQ2 mount with aluminum tripod，载重4.1千克。需要注意的是，该赤道仪不直接支持鸠尾板。EQ2还有一个特别的版本为Sky-Watcher NEQ2 mount with steel tripod，支持鸠尾板(单螺丝固定)。
 ##### 小型赤道仪(轻便有效的小型赤道仪，载重5-10千克)
-* 信达(Sky-Watcher)的EQ3：即Sky-Watcher EQ3 mount with aluminum tripod和Sky-Watcher EQ3 mount with steel tripod，载重5.5千克。国内版本还有EQ3W版(有PT5C极轴镜)。此外，还有带GOTO的EQ3 Pro。
-* 信达(Sky-Watcher)的EQ5(国内不提供)：即Sky-Watcher EQ5 mount with steel tripod，载重9.1千克。
+* 信达(Sky-Watcher)的EQ3(※手动)：即Sky-Watcher EQ3 mount with aluminum tripod和Sky-Watcher EQ3 mount with steel tripod，载重5.5千克。国内版本还有EQ3W版(有PT5C极轴镜)。此外，还有带GOTO的EQ3 Pro。
+* 信达(Sky-Watcher)的EQ5(※手动)(国内不提供)：即Sky-Watcher EQ5 mount with steel tripod，载重9.1千克。
+* 威信(Vixen)AP赤道仪：即Vixen 天体望遠鏡 APマウント(手动)，载重6千克。还有Vixen 天体望遠鏡 AP-SMマウント(赤经电动)和Vixen 天体望遠鏡 AP-WLマウント(双轴电驱)。
 ##### 中型赤道仪(核心配置。载重10-20千克)
-* 星特朗(Celestron)的AVX赤道仪：即Celestron Advanced VX Mount and Tripod，载重30磅(13.6千克)。
-* 星特朗(Celestron)的CGEM赤道仪：即Celestron CGEM II EQ Mount and Tripod，载重40磅(18千克)。
+* 星特朗(Celestron)AVX赤道仪：即Celestron Advanced VX Mount and Tripod，载重30磅(13.6千克)。
+* 星特朗(Celestron)CGEM赤道仪：即Celestron CGEM II EQ Mount and Tripod，载重40磅(18千克)。
 * 信达(Sky-Watcher)HEQ5 Pro：即Sky-Watcher HEQ5 Pro，载重13.7千克。还有Sky-Watcher AZ-EQ5 Pro，载重15千克。
 * 信达(Sky-Watcher)HEQ5-R Pro(国内不提供)：即Sky-Watcher HEQ5-R Pro。重锤2个5.3千克，三脚架5.6千克，赤道仪12千克，载重15千克。
 * 信达(Sky-Watcher)EQ6：即Sky-Watcher EQ6R-Pro(国内版本为EQ6-R)，载重20千克。值得一提的是，EQ6还有一个特别版本Sky-Watcher AZ-EQ6 Pro。
+* 威信(Vixen)SX2赤道仪：即Vixen 天体望遠鏡 SX2赤道儀WL，载重12千克。
+* 威信(Vixen)SXD2赤道仪：即Vixen 天体望遠鏡 SXD2赤道儀WL，载重15千克。
+* 威信(Vixen)SXP2赤道仪：即Vixen 天体望遠鏡 SXP2赤道儀WL，载重17千克。
 ##### 重型赤道仪(非常沉重的赤道仪，载重20千克以上)
-* 星特朗(Celestron)的CGX赤道仪：即Celestron CGX Equatorial Mount and Tripod，载重55磅(25千克)。
-* 星特朗(Celestron)的CGXL赤道仪：即Celestron CGX-L Equatorial Mount and Tripod，载重75磅(34千克)。
+* 星特朗(Celestron)CGX赤道仪：即Celestron CGX Equatorial Mount and Tripod，载重55磅(25千克)。
+* 星特朗(Celestron)CGXL赤道仪：即Celestron CGX-L Equatorial Mount and Tripod，载重75磅(34千克)。
 * 信达(Sky-Watcher)EQ8赤道仪：即Sky-Watcher EQ8 Pro(国内版本为EQ8-R与EQ8-RH(有RA高精度雷绍尼码盘))，载重50千克。
+* 威信(Vixen)AXJ赤道仪：即Vixen 天体望遠鏡 AXJ赤道儀WL，载重22千克。
+* 威信(Vixen)AXD2赤道仪：即Vixen 天体望遠鏡 AXD2赤道儀WL，载重30千克。
 * 派拉蒙(Paramount)MYT赤道仪：载重70磅(32千克)。
 * 派拉蒙(Paramount)赤道仪：载重125磅(56千克)。
 * 派拉蒙(Paramount)ME赤道仪：载重240磅(109千克)。
 ##### 经纬仪
-* 
-* 威信(Vixen)StanPortaⅡ：载重5千克。
+* 威信(Vixen)移动便携经纬仪(※手动)：即Vixen 天体望遠鏡 モバイルポルタ経緯台(三脚付)，载重3.5千克。
+* 威信(Vixen)ポルタⅡ(※手动)：即Vixen 天体望遠鏡 ポルタII 経緯台(三脚付)，载重5千克。
+* 威信(Vixen)APZ经纬仪(※手动)：即Vixen 天体望遠鏡 APZマウント，载重8千克。
+* 威信(Vixen)HF2经纬仪(※手动)：即Vixen 天体望遠鏡 HF2経緯台，载重13千克。
 #### 望远镜的存储、运输与维护
 ##### 存储与运输
 对于相当轻小的望远镜，你可以购买合适的望远镜包用来运输。对于大多数的望远镜，一个箱子是必须的。不要在箱子上省钱，务必确保箱子结实可靠。放置在天文台中的固定的望远镜可在较长时间不用的时候使用一个望远镜衣或不透明塑料袋覆盖住，需要保证覆盖物轻便洁净。在任何时候，务必确保存储的环境干燥清洁。  
