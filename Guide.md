@@ -169,8 +169,30 @@
 * 如果你有专业的目视观测经验，或者有一定的科研需求，我们推荐星特朗(Celestron)的9.25英寸的CPC 925 GPS(XLT)的或11英寸的CPC Dexule 1100 HD，这些望远镜有着非常沉重的叉式支架，它们非常稳定，并且跟踪非常准确，也可通过连接CAA(作为场旋消除器使用)进行长时间曝光摄影。  
 * 如果你有自己的天文台或居住在别墅，并且你有专业的目视观测经验，我们推荐你考虑星特朗(Celestron)的CGEM Ⅱ 800 SCT、CGX EQ 925 SCT、CGX-L EQ 1100 HD。这些望远镜均采取非常沉重的赤道仪结构，不需要场旋消除即可用于摄影。  
 * 如果你是狂热的目视观测爱好者，我们向你推荐信达(Sky-Watcher)的大口径道布森式望远镜，例如带有计算机引导的Dob 16" SynScan、StarGate 18" SynScan、StarGate 20" SynScan道布森式望远镜。这些望远镜非常巨大，但是能够提供绝佳的目视观测效果。  
-
-
+#### 推荐的独立式托架
+前面我们讲解了推荐的望远镜，其中，有一些望远镜是只包含光学镜筒的，你需要购买单独的独立式托架使用。这些独立式托架分为经纬仪和赤道仪。经纬仪的工作方式是方位角与高度角，赤道仪的工作方式是赤经和赤纬。其中，如果需要进行长时间曝光摄影，经纬仪需要相机旋转器(CAA)消除场旋，赤道仪需要对准极轴。
+##### 入门级赤道仪(载重5千克以下)
+* 信达(Sky-Watcher)的EQ1(国内不提供)：即Sky-Watcher EQ1 mount with aluminum tripod，载重3.2千克。需要注意的是，该赤道仪不直接支持鸠尾板。
+* 信达(Sky-Watcher)的EQ2(国内不提供)：即Sky-Watcher EQ2 mount with aluminum tripod，载重4.1千克。需要注意的是，该赤道仪不直接支持鸠尾板。EQ2还有一个特别的版本为Sky-Watcher NEQ2 mount with steel tripod，支持鸠尾板(单螺丝固定)。
+##### 小型赤道仪(轻便有效的小型赤道仪，载重5-10千克)
+* 信达(Sky-Watcher)的EQ3：即Sky-Watcher EQ3 mount with aluminum tripod和Sky-Watcher EQ3 mount with steel tripod，载重5.5千克。国内版本还有EQ3W版(有PT5C极轴镜)。此外，还有带GOTO的EQ3 Pro。
+* 信达(Sky-Watcher)的EQ5(国内不提供)：即Sky-Watcher EQ5 mount with steel tripod，载重9.1千克。
+##### 中型赤道仪(核心配置。载重10-20千克)
+* 星特朗(Celestron)的AVX赤道仪：即Celestron Advanced VX Mount and Tripod，载重30磅(13.6千克)。
+* 星特朗(Celestron)的CGEM赤道仪：即Celestron CGEM II EQ Mount and Tripod，载重40磅(18千克)。
+* 信达(Sky-Watcher)HEQ5 Pro：即Sky-Watcher HEQ5 Pro，载重13.7千克。还有Sky-Watcher AZ-EQ5 Pro，载重15千克。
+* 信达(Sky-Watcher)HEQ5-R Pro(国内不提供)：即Sky-Watcher HEQ5-R Pro。重锤2个5.3千克，三脚架5.6千克，赤道仪12千克，载重15千克。
+* 信达(Sky-Watcher)EQ6：即Sky-Watcher EQ6R-Pro(国内版本为EQ6-R)，载重20千克。值得一提的是，EQ6还有一个特别版本Sky-Watcher AZ-EQ6 Pro。
+##### 重型赤道仪(非常沉重的赤道仪，载重20千克以上)
+* 星特朗(Celestron)的CGX赤道仪：即Celestron CGX Equatorial Mount and Tripod，载重55磅(25千克)。
+* 星特朗(Celestron)的CGXL赤道仪：即Celestron CGX-L Equatorial Mount and Tripod，载重75磅(34千克)。
+* 信达(Sky-Watcher)EQ8赤道仪：即Sky-Watcher EQ8 Pro(国内版本为EQ8-R与EQ8-RH(有RA高精度雷绍尼码盘))，载重50千克。
+* 派拉蒙(Paramount)MYT赤道仪：载重70磅(32千克)。
+* 派拉蒙(Paramount)赤道仪：载重125磅(56千克)。
+* 派拉蒙(Paramount)ME赤道仪：载重240磅(109千克)。
+##### 经纬仪
+* 
+* 威信(Vixen)StanPortaⅡ：载重5千克。
 #### 望远镜的存储、运输与维护
 ##### 存储与运输
 对于相当轻小的望远镜，你可以购买合适的望远镜包用来运输。对于大多数的望远镜，一个箱子是必须的。不要在箱子上省钱，务必确保箱子结实可靠。放置在天文台中的固定的望远镜可在较长时间不用的时候使用一个望远镜衣或不透明塑料袋覆盖住，需要保证覆盖物轻便洁净。在任何时候，务必确保存储的环境干燥清洁。  
