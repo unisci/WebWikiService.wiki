@@ -22,18 +22,18 @@
 ### 环境安装
 请注意，这些环境可能不是必须的，但是我们推荐你考虑安装它们。  
 **普通用户仅安装(推荐)：**
-* [Java](www.java.com/download)
-* [Microsoft Office](www.office.com)
-* [Microsoft Visual C++ Redistributable](learn.microsoft.com/cpp/windows/latest-supported-vc-redist/)
+* [Java](//www.java.com/download)
+* [Microsoft Office](//www.office.com)
+* [Microsoft Visual C++ Redistributable](//learn.microsoft.com/cpp/windows/latest-supported-vc-redist/)
 
 **仅高级用户请安装(如果你不懂，请不要安装这些东西中的任何一个！)：**  
 针对高级用户，我们默认你知道这些东西如何安装，我们将不再赘述。  
-* [GoLong](go.dev/dl)
-* [JDK](www.oracle.com/java/technologies/downloads)
-* [Node](nodejs.org/download)
-* [Octave](www.octave.org/download)
-* [Python](www.python.org/downloads)
-* [Visual Studio Code](code.visualstudio.com/download)
+* [GoLong](//go.dev/dl)
+* [JDK](//www.oracle.com/java/technologies/downloads)
+* [Node](//nodejs.org/download)
+* [Octave](//www.octave.org/download)
+* [Python](//www.python.org/downloads)
+* [Visual Studio Code](//code.visualstudio.com/download)
 ### Stellarium软件课程
 #### 准备工作
 ##### 基础需求
