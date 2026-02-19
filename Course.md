@@ -220,7 +220,7 @@
 ##### 配件选购
 * 锐星(Askar)的80PHQ复消色差折射式望远镜
 * 锐星(Askar)的80PHQ 0.76x 全幅减焦镜
-* 信达(Sky-Watcher)的HEQ5 Pro赤道仪，或星特朗(Celestron)的AVX赤道仪
+* 信达(Sky-Watcher)的HEQ5 Pro赤道仪，或星特朗(Celestron)的AVX赤道仪(以HEQ5赤道仪为例)
 * 振旺(ZWO)的导星相机(以ASI174MINI为例)(可用任一行星相机替代使用)
 * 振旺(ZWO)的彩色行星相机(以ASI585MC为例)
 * 振旺(ZWO)的彩色深空冷冻相机(以ASI2600MC为例)
