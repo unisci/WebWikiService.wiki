@@ -31,7 +31,6 @@
 * [GoLong](//go.dev/dl)
 * [JDK](//www.oracle.com/java/technologies/downloads)
 * [Node](//nodejs.org/download)
-* [Octave](//www.octave.org/download)
 * [Python](//www.python.org/downloads)
 * [Visual Studio Code](//code.visualstudio.com/download)
 ### Stellarium软件课程
@@ -44,7 +43,7 @@
 * 存储空间：600MB(推荐1.5GB)。
 * 其它硬件：键盘、定点设备(鼠标等)。
 ##### 软件下载
-首先，请访问Stellarium软件的官方网站(stellarium.org)，然后在网站上方根据所需的操作系统下载。  
+首先，请访问[Stellarium官方网站](stellarium.org)，然后在网站上方根据所需的操作系统下载。  
 请注意：Stellarium采取Github CDN进行软件包分发，由于特殊原因，国内访问Github可能存在困难，请挑选网络连接较为稳定的时间段使用多线程下载器(例如IDM等)快速下载。
 * 对于Windows操作系统：Windows7和Windows8请下载【Windows x86_64 Qt5 Windows 7+】，Windows10和Windows11请下载【Windows x86_64 Qt6 Windows 10+】。
 * 对于Macintosh电脑(MacOS操作系统)，请下载【macOS 11.0+ Qt6 universal】。
@@ -230,3 +229,14 @@
 * 夜湾(Wanderer)的相机旋转器(以WandererRatator R2 Mini为例)
 * 滤镜(LRGBHSO)(以Antila为例)
 * 导星镜
+
+####
+* 输入经纬度和海拔高度
+对于经纬度和海拔高度，我们给出如下方法查看：
+  * 对于使用安卓(Android)操作系统（华为(HUAWEI)、小米(Xiaomi)、三星(SAMSUNG)）的手机用户：可以通过系统的【指南针】应用查询。在【设置】中打开【指南针的定位服务】后，打开【指南针】应用，应用内会显示经纬度和海拔高度信息。
+  * 对于使用iOS(Apple)操作系统的手机用户：
+    * 如果你使用的系统版本为【iOS 14】及以下：在【设置】中，打开【】
+    * 如果你使用的系统版本为【iOS 15】及以上：你需要使用【快捷指令】查询这些信息。我们为你提供这样一份代码，你可以参考这份代码编写：  
+######
+     【当前位置】→【将变量[位置数据]设为[位置]】→【当前日期】→【格式化当期日期[日期格式:长][时间格式:长][区域:简体中文(中国大陆)]】→【从[位置数据]获取[纬度]】→【从[位置数据]获取[经度]】→【从[位置数据]获取[海拔高度]】→【从[位置数据]获取[地区]】→【从[位置数据]获取[州/省]】→【从[位置数据]获取[城市]】→【从[位置数据]获取[街道]】→【无】→【词典{纬度:[纬度],经度:[经度],海拔高度:[海拔高度],地区:[地区],州/省:[州/省],城市:[城市],街道:[街道],时间:[格式化后的日期]}】
+>`纬度`、`经度`、`海拔高度`、`地区`、`州/省`、`城市`、`街道`、`时间`均为【文本】格式字段。
