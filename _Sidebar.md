@@ -16,7 +16,5 @@
 ### 社区服务
 [社区支持](../discussions)<br/>
 [留言板](../issues)<br/>
-## 边栏服务
-[【返回产品服务主页】](./Home)<br/>
 ## 版权声明
 © 星月社. All rights reserved.<br/>
