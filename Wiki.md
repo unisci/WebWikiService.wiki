@@ -71,65 +71,56 @@ status=ok<br/>
 
 ### [William Optics]景德光学
 company="William Optics"<br/>
-[[WILLIAM OPTICS]景德光学](//williamoptics.com)<br/>
+[[William Optics]景德光学](//williamoptics.com)<br/>
 status=ok<br/>
 
 ### [Sharpstar]锐星
 company="嘉兴锐星光学仪器有限公司"<br/>
 [[Sharpstar]锐星](//gb.sharpstar-optics.com)<br/>
-status=ok<br/>
 [[Sharpstar]锐星(国际)](//www.sharpstar-optics.com)<br/>
 
 ### [Sky Rover]天虎
 company="云南天虎光学科技有限公司"<br/>
 [[Sky Rover]天虎](//www.sky-rover.cn)<br/>
-status=ok<br/>
 
 ## Accessoris附件
 
 ### [ZWO]振旺
 company="苏州振旺光电有限公司"<br/>
 [[ZWO]振旺](//www.zwoastro.cn)<br/>
-status=ok<br/>
 [[ZWO]振旺(国际)](//zwoasi.com)<br/>
 type=ccd<br/>
 
 ### [QHYCCD]
 company="光速视觉(北京)科技有限公司"  
 [QHYCCD](//www.qhyccd.cn)<br/>
-status=ok<br/>
 [QHYCCD(国际)](//www.qhyccd.com)<br/>
 type=ccd<br/>
 
 ### [QSI]量子科学照相
 company="Atik Cameras Limited"<br/>
 [[QSI]量子科学照相](//qsimaging.com)<br/>
-status=ok<br/>
 type=ccd<br/>
 
 ### [SBIG]圣巴巴拉仪器集团
 company="Diffraction Limited"  
 [[SBIG]圣巴巴拉仪器集团](//diffractionlimited.com)<br/>
-status=ok<br/>
 type=ccd<br/>
 
 ### [Finger Lakes]手指湖仪器
 company="Finger Lakes Instrumentation"<br/>
 [[Finger Lakes]手指湖仪器](//flicamera.com)<br/>
-status=ok<br/>
 type=ccd<br/>
 
 ### [PlayerOne]头号玩家
 company="头号玩家天文科技"<br/>
 [[PlayerOne]头号玩家](//player-one-astronomy.cn)<br/>
-status=ok<br/>
 [[PlayerOne]头号玩家(国际)](//player-one-astronomy.com)<br/>
 type=ccd<br/>
 
 ### [ToupTek]图谱
 company="杭州图谱光电科技有限公司"<br/>
 [[ToupTek]图谱](//www.touptek-astro.com.cn)<br/>
-status=ok<br/>
 [[ToupTek]图谱(国际)](//www.touptek-astro.com)<br/>
 type=ccd<br/>
 
@@ -152,19 +143,19 @@ company="Software Bisque"<br/>
 status=ok<br/>
 type=mounts
 
-## [Optolong]宇隆
+### [Optolong]宇隆
 company="昆明宇隆广电技术有限公司"<br/>
 [[Optolong]宇隆](//optplong.cn)<br/>
 status=ok<br/>
 type=filter
 
-## [Antlia]
+### [Antlia]
 company="Antlia Filter"<br/>
 [[Antlia]](//www.antliafilter.com)<br/>
 status=ok<br/>
 type=filter
 
-## [Chroma]
+### [Chroma]
 company="Chroma Technonogy Corp."<br/>
 [[Chroma]](//www.chroma.com)<br/>
 status=ok<br/>
