@@ -22,7 +22,7 @@
 ## 软件课程
 ### 环境安装
 请注意，这些环境可能不是必须的，但是我们推荐你考虑安装它们。  
-**所有用户必须安装(强制)：**
+**所有用户必须安装(强制)(仅限Windows用户使用)：**
 * [ASCOM](//ascom-standards.com/Downloads/Index.html)
   * 点击页面右侧的【Platform X.X.X】下方的【Download】即可下载。
 
