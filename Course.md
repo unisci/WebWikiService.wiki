@@ -22,8 +22,12 @@
 ## 软件课程
 ### 环境安装
 请注意，这些环境可能不是必须的，但是我们推荐你考虑安装它们。  
+**所有用户必须安装(强制)：**
+* [ASCOM](//ascom-standards.com/Downloads/Index.html)
+  * 点击页面右侧的【Platform X.X.X】下方的【Download】即可下载。
+
 **普通用户仅安装(推荐)：**
-* [Java](//www.java.com/download)
+* [Java JRE](//www.java.com/download)
 * [Microsoft Office](//www.office.com)
 * [Microsoft Visual C++ Redistributable](//learn.microsoft.com/cpp/windows/latest-supported-vc-redist/)
 
@@ -34,6 +38,7 @@
 * [Node](//nodejs.org/download)
 * [Python](//www.python.org/downloads)
 * [Visual Studio Code](//code.visualstudio.com/download)
+
 ### Stellarium软件课程
 #### 准备工作
 ##### 基础需求
