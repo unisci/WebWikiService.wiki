@@ -61,6 +61,14 @@ Orion Optics<br/>
 William Optics<br/>
 [[William Optics]景德光学](//williamoptics.com)<br/>
 
+### [PlaneWave]平面波
+PlaneWave Instruments<br/>
+[[PlaneWave]平面波](//planewave.com)<br/>
+
+### [ASA]
+ASA Astrosysteme GmbH<br/>
+[[ASA]](//www.astrosysteme.com)<br/>
+
 ### [Sharpstar]锐星
 嘉兴锐星光学仪器有限公司<br/>
 [[Sharpstar]锐星](//gb.sharpstar-optics.com)<br/>
