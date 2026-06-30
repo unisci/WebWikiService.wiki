@@ -40,8 +40,8 @@ Meade Instruments<br/>
 
 ### [Sky-Watcher]星达(信达)
 Pacific Telescope Corp.<br/>
-[[Sky-Watcher]信达(星达)](//www.skywatcher.com)<br/>
-[[Sky-Watcher]信达(星达)(中国)](//www.xdwyj.com)<br/>
+[[Sky-Watcher]星达](//www.skywatcher.com)<br/>
+[[Sky-Watcher]星达(中国)](//www.xdwyj.com)<br/>
 
 ### [Takahashi]高桥
 株式会社 高橋製作所<br/>
@@ -86,8 +86,9 @@ Guang Sheng Optical<br/>
 BOSMA IND CO.,LTD<br/>
 [[BOSMA]博冠](//www.bosma.com.cn)<br/>
 
-### [ES]探索科学
-
+### [Explore Scientific]探索科学
+Explore Scientific<br/>
+[[Explore Scientific]探索科学](//explorescientific.com)<br/>
 
 ## Accessoris附件
 
