@@ -78,6 +78,17 @@ ASA Astrosysteme GmbH<br/>
 云南天虎光学科技有限公司<br/>
 [[Sky Rover]天虎](//www.sky-rover.cn)<br/>
 
+### [GSO]
+Guang Sheng Optical<br/>
+[[GSO]](//www.gs-telescope.com)<br/>
+
+### [BOSMA]博冠
+BOSMA IND CO.,LTD<br/>
+[[BOSMA]博冠](//www.bosma.com.cn)<br/>
+
+### [ES]探索科学
+
+
 ## Accessoris附件
 
 ### [ZWO]振旺
